@@ -1,0 +1,61 @@
+/* 自定义 ::: tree 容器（配合 .vitepress/tree-container.ts）
+   连接线是真实字符（├── │ └──），这里只负责容器外观与紧凑行距 */
+
+.tree-block {
+  margin: 16px 0 24px;
+  padding: 14px 20px 16px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg-soft);
+  /* 内容超宽时出现滚动条，不换行（树保持单行逐行结构） */
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.tree-block .tree-root {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--vp-c-text-1);
+}
+
+/* 逐行树：等宽字体保证 │ / ├── / └── 列对齐；行间无额外间距
+   （前缀空格由插件输出为 &nbsp;，不依赖 white-space） */
+.tree-block .tree-line {
+  font-family: Consolas, "Cascadia Mono", "Microsoft YaHei", monospace;
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--vp-c-text-1);
+}
+
+.tree-block .tree-branch {
+  color: var(--vp-c-text-3);
+}
+
+/* ===== color 参数：按层级配色（根 + 分支按深度递进） ===== */
+
+.tree-block--color .tree-root {
+  color: #1971c2;
+}
+
+.tree-block--color .tree-line--d1 { color: #1971c2; } /* 蓝 */
+.tree-block--color .tree-line--d2 { color: #2f9e44; } /* 绿 */
+.tree-block--color .tree-line--d3 { color: #e8590c; } /* 橙 */
+.tree-block--color .tree-line--d4 { color: #9c36b5; } /* 紫 */
+.tree-block--color .tree-line--d5 { color: #0c8599; } /* 青 */
+
+/* 连接线、链接跟随层级色 */
+.tree-block--color .tree-branch {
+  color: inherit;
+}
+
+.tree-block--color .tree-line a {
+  color: inherit;
+}
+
+/* 暗色模式用同色系的亮色版本，保证对比度 */
+.dark .tree-block--color .tree-root { color: #4dabf7; }
+.dark .tree-block--color .tree-line--d1 { color: #4dabf7; }
+.dark .tree-block--color .tree-line--d2 { color: #51cf66; }
+.dark .tree-block--color .tree-line--d3 { color: #ff922b; }
+.dark .tree-block--color .tree-line--d4 { color: #da77f2; }
+.dark .tree-block--color .tree-line--d5 { color: #3bc9db; }

@@ -6,20 +6,22 @@ title: "Visual Studio 编辑器"
 
 # Markmap 知识体系
 
-```
-Visual Studio Installer（安装管理器，本体固定 C 盘）
-├── 下载: https://visualstudio.microsoft.com/zh-hans/downloads/
-├── Visual Studio（IDE 集成开发环境）
-│   ├── 代码编辑器
-│   ├── 工程管理（.sln 解决方案 -> 记录项目全局配置 -> 启动项目入口）
-│   ├── 构建系统（默认 MSbuild 构建引擎 -> 编译代码 -> .exe）
-│   ├── 调试器
-│   ├── Git 集成
-│   └── 性能分析工具
-├── Workload 工作负载（按“开发场景”打包好的一组组件集合）
-│   └──  C++ 桌面开发环境
-└── END
-```
+::: tree color index
+
+- Visual Studio Installer（安装管理器，本体固定 C 盘）
+  - 下载: https://visualstudio.microsoft.com/zh-hans/downloads/
+  - Visual Studio（IDE 集成开发环境）
+    - 代码编辑器
+    - 工程管理（.sln 解决方案 -> 记录项目全局配置 -> 启动项目入口）
+    - 构建系统（默认 MSbuild 构建引擎 -> 编译代码 -> .exe）
+    - 调试器
+    - Git 集成
+    - 性能分析工具
+  - Workload 工作负载（按“开发场景”打包好的一组组件集合）
+    - C++ 桌面开发环境
+- END
+
+:::
 
 # FAQ 常见问题
 

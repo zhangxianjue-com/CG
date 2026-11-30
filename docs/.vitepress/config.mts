@@ -1,10 +1,16 @@
 import { defineConfig } from "vitepress";
+import { treePlugin } from "./tree-container";
 
 export default defineConfig({
   base: "/CG/",
   lang: "zh-CN",
   title: "CG · 图形学学习笔记",
   description: "从零学习计算机图形学：路线图、笔记与渲染引擎",
+  markdown: {
+    config: (md) => {
+      md.use(treePlugin);
+    },
+  },
   themeConfig: {
     nav: [
       { text: "首页", link: "/" },

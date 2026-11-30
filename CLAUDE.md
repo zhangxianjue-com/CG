@@ -49,7 +49,7 @@ build/Release/vscode-glm.exe
 
 ## 结构要点
 
-- **docs/**：笔记页面直接以 Markdown 维护在 `docs/notes/`（曾用 Excalidraw 生成，**已彻底移除，不要再引入**）；侧边栏是 `docs/.vitepress/config.mts` 里的静态配置（没有自动清单）；配图 SVG 放 `docs/public/diagrams/`，页面里用普通 md 图片语法引用
+- **docs/**：笔记页面直接以 Markdown 维护在 `docs/notes/`（曾用 Excalidraw 生成，**已彻底移除，不要再引入**）；侧边栏是 `docs/.vitepress/config.mts` 里的静态配置（没有自动清单）；配图 SVG 放 `docs/public/diagrams/`，页面里用普通 md 图片语法引用。自定义 markdown 容器 `::: tree`（目录树，内容为 Markdown 嵌套列表）在 `docs/.vitepress/tree-container.ts`（markdown-it 块级规则，经 config.mts 的 `markdown.config` 注册），样式在 `.vitepress/theme/style.css`（由 `.vitepress/theme/index.js` 引入）——注意 theme 入口是 `index.js`，Vite 扩展名解析 js 优先于 ts。渲染用真实字符 ├── / │ / └── 逐行输出（不用 CSS 伪元素/边框拼装），前缀空格必须输出为 `&nbsp;`（VitePress 构建的 HTML 压缩会把连续普通空格折叠成一个，导致 │ 列错位）。⚠️ vitepress 内置（vendored）markdown-it 的 `bMarks`/`sCount`/`getLines` 语义与标准版不同（bMarks=行首、首个非空格=bMarks+tShift、getLines 返回空串），细节见插件内注释
 - **tools/publisher-cpp/**：C++20 + FTXUI（FetchContent 拉 v6.1.9）重写的「yushu-project-management」。`src/` 四模块：`main.cpp` 入口分发（`--cli` 参数 → 命令行模式，否则 TUI）、`engine.cpp`（构建/发布/验证流程：`CreateProcessW`+管道执行命令、WinHTTP 验证站点）、`cli.cpp`、`tui.cpp`（全屏终端 UI + 工作线程）。`tools/yushu-project-management.exe` 是**被 git 跟踪的编译产物**，源码改动后要重新编译复制
 - **demos/**：2026-11-25 已清空；内容由用户手动编写重建，**不要用 AI 生成 demo 内容**。原结构供参考：每阶段一个独立目录（如 `phase1-GLM`），各自带 CMakeLists.txt + CMakePresets.json，GLM 通过 FetchContent 引入（纯头文件）
 - **重构进行中**：根 `CMakeLists.txt`/`CMakePresets.json`、`engine/`、`third_party/` 已被用户删除，demos 暂时是独立工程；README 的「构建」章节因此过期，以各 demo 目录内实际配置为准
@@ -62,7 +62,7 @@ build/Release/vscode-glm.exe
 - md 笔记按统一模板写，页面由四部分组成（示例：`docs/notes/04-unreal/game-animation/motion-matching.md`）：
   1. frontmatter 写 `title`（页面不写 H1 标题）
   2. `> 一句话概述`：一句话概括整页内容
-  3. `# Markmap 知识体系`：用 ```md 代码块画目录树（目录名带 `/`，├── │ └── 多层嵌套），配图放树之后
+  3. `# Markmap 知识体系`：用自定义容器 `::: tree` 画目录树（与 `::: details` 同语法，以 `:::` 闭合；内容是 Markdown 嵌套列表——**第一个顶层列表项是根标题**，其余项按缩进渲染成 ├──/└── 分支树，每 2 空格一级（兼容 4 空格），空列表项 `-` 直接忽略、不渲染空行；目录名带 `/`，裸 URL 自动变链接）。可选参数写在 `::: tree` 后、空格分隔：`color`（按层级配色：蓝→绿→橙→紫→青，亮暗模式自适应）、`index`（自动编号，第一级根标题无序号，二级起为 `1.`、`1-1.`、`1-1-1.`），如 `::: tree color index`；`- END` 是特殊标记（树尾收束）：**不参与 index 序号、不受序号影响，无论写在哪个层级都提为第一级并排在最后**（渲染为 `└── END`）；配图放树之后
   4. `# FAQ 常见问题`：有序列表列问题（问题以？结尾独占一行），答案缩进写在问题下方、用 `::: details 查看答案` 折叠块包裹；答案里可配图、可嵌套有序列表分步
 - 笔记配图用手绘 **SVG 示意图**（参考 `docs/notes/01-cpp/visual-studio.md` 的 FAQ 配图），放 `docs/public/diagrams/<章节>/`，页面用普通 md 语法 `/diagrams/<章节>/xxx.svg` 引用：
   1. 画「示意界面」而非伪造截图：只画关键元素（勾选框、标签页、行号、按钮、卡片 + 箭头流程），不追求像素级还原
