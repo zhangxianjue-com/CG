@@ -149,7 +149,13 @@ title: "VS Code 编辑器"
       }
       ```
 
-      - 新建终端即带 MSVC 环境，`cl` 直接可用。路径找法：命令行运行 `vswhere -latest -property installationPath` 得到 VS 安装目录，脚本在 `<安装目录>\VC\Auxiliary\Build\vcvars64.bat`。
+      - 新建终端即带 MSVC 环境，`cl` 直接可用。路径找法：命令行运行下面这条（`vswhere.exe` 不在 PATH，必须写完整路径），得到 VS 安装目录后，脚本在 `<安装目录>\VC\Auxiliary\Build\vcvars64.bat`：
+
+      ```cmd
+      "C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe" -latest -property installationPath
+      ```
+
+      本机输出 `D:\Apps\VS\App`，所以脚本路径就是 `D:\Apps\VS\App\VC\Auxiliary\Build\vcvars64.bat`。
 
    3. **③ 创建项目**：VS Code 没有项目模板，以文件夹为单位——新建 `hello-cpp` 文件夹 → 菜单 File → Open Folder 打开 → 新建文件 `main.cpp`。
 
@@ -157,7 +163,16 @@ title: "VS Code 编辑器"
 
    4. **④ 编写代码**：在 `main.cpp` 里写第一个程序，`std::cout` 打印一行；C/C++ 扩展提供自动补全。
 
-      ![编写 main.cpp](/diagrams/01-cpp/vscode-write-code.svg)
+      ```c++
+      #include <iostream>
+
+      int main()
+      {
+          std::cout << "hello world" << std::endl;
+          std::cin.get();
+          return 0;
+      }
+      ```
 
    5. **⑤ 配置 tasks.json（一键编译）**：项目根目录新建 `.vscode/tasks.json`，把编译命令注册成任务：
 
@@ -168,8 +183,13 @@ title: "VS Code 编辑器"
           {
             "label": "编译 main.cpp",
             "type": "shell",
-            "command": "cl",
-            "args": ["/EHsc", "main.cpp"],
+            "command": "call D:\\Apps\\VS\\App\\VC\\Auxiliary\\Build\\vcvars64.bat && cl /EHsc main.cpp",
+            "options": {
+              "shell": {
+                "executable": "cmd.exe",
+                "args": ["/d", "/c"]
+              }
+            },
             "group": { "kind": "build", "isDefault": true },
             "problemMatcher": "$msCompile"
           }
@@ -177,7 +197,7 @@ title: "VS Code 编辑器"
       }
       ```
 
-      `Ctrl+Shift+B` 一键编译 → 生成 `main.exe`；编译错误列在「问题」面板，双击错误跳到源码对应行。各字段详解见上方「配置文件」章节。
+      `Ctrl+Shift+B` 一键编译 → 生成 `main.exe`；
 
       ![集成终端编译运行](/diagrams/01-cpp/vscode-run.svg)
 
