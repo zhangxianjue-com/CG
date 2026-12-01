@@ -31,7 +31,7 @@ title: "VS Code 编辑器"
    1. **① 下载**：官网 https://code.visualstudio.com/ 下载 Windows 版安装包。
    2. **② 安装**：运行安装器 → 同意协议 → 选安装位置 →「选择附加任务」勾上 **「添加到 PATH」**（重启终端后生效）。
 
-      ![VS Code 安装器勾选附加任务](/diagrams/01-cpp/vscode-installer.svg)
+      ![VS Code 安装器勾选附加任务](/diagrams/002-cpp/vscode-installer.svg)
 
    3. **③ 启动**：，双击【桌面快捷方式】启动即可。
 
@@ -133,7 +133,7 @@ title: "VS Code 编辑器"
    从零到能一键编译、断点调试并输出 `.exe`，共 7 步：**安装环境 → 配置终端 → 创建项目 → 编写代码 → 一键编译（tasks.json）→ F5 调试（launch.json）→ 输出 .exe**。
    1. **① 安装环境**：安装「Visual Studio Installer」→ 勾选工作负载「使用 C++ 的桌面开发」（自带 MSVC 工具集 `cl` 与 Windows SDK）→ 安装；VS Code 扩展市场安装 **C/C++** 扩展（ms-vscode.cpptools，提供自动补全与 `cppvsdbg` 调试器）。
 
-      ![VS Code 装扩展并继承 MSVC 环境](/diagrams/01-cpp/vscode-install.svg)
+      ![VS Code 装扩展并继承 MSVC 环境](/diagrams/002-cpp/vscode-install.svg)
 
    2. **② 配置终端（一次性，免去每次从 Developer Command Prompt 启动）**：`cl` 不在系统 PATH，平时靠 `vcvars64.bat` 注入 MSVC 环境变量（PATH、INCLUDE、LIB）。把集成终端配成自动执行该脚本的 profile，之后正常启动 VS Code 即可：
       - `Ctrl+Shift+P` →「Preferences: Open User Settings (JSON)」→ 加入（已有设置则合并这两项）：
@@ -160,7 +160,7 @@ title: "VS Code 编辑器"
 
    3. **③ 创建项目**：VS Code 没有项目模板，以文件夹为单位——新建 `hello-cpp` 文件夹 → 菜单 File → Open Folder 打开 → 新建文件 `main.cpp`。
 
-      ![新建文件夹与 main.cpp](/diagrams/01-cpp/vscode-new-project.svg)
+      ![新建文件夹与 main.cpp](/diagrams/002-cpp/vscode-new-project.svg)
 
    4. **④ 编写代码**：在 `main.cpp` 里写第一个程序。
 
@@ -200,7 +200,7 @@ title: "VS Code 编辑器"
 
       `Ctrl+Shift+B` 一键编译 → 生成 `main.exe`；
 
-      ![集成终端编译运行](/diagrams/01-cpp/vscode-run.svg)
+      ![集成终端编译运行](/diagrams/002-cpp/vscode-run.svg)
 
    6. **⑥ 配置 launch.json（F5 调试）**：项目根目录新建 `.vscode/launch.json`，`preLaunchTask` 引用上一步的任务名，实现「F5 → 自动编译 → 启动调试」：
 
@@ -224,6 +224,6 @@ title: "VS Code 编辑器"
 
    7. **⑦ 手动编译与输出 .exe**：也可以不建任务，直接在集成终端敲 `cl /EHsc main.cpp` 编译；`cl` 默认在文件夹里生成与源文件同名的 `main.exe`，双击即可运行，改名用 `cl /EHsc /Fe:app.exe main.cpp`。
 
-      ![编译产物 main.exe](/diagrams/01-cpp/vscode-build-exe.svg)
+      ![编译产物 main.exe](/diagrams/002-cpp/vscode-build-exe.svg)
 
    :::

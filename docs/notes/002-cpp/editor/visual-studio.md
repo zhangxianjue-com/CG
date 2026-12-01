@@ -61,22 +61,22 @@ title: "Visual Studio 编辑器"
    从零到跑出第一个 `.exe` 共五步：**安装环境 → 创建项目 → 编写代码 → 运行代码 → 输出 .exe**。
    1. **① 安装环境**：运行 VS Installer，勾选工作负载「使用 C++ 的桌面开发」，右侧「安装详细信息」默认带 MSVC 工具集、Windows SDK、CMake 工具，点「安装」。安装位置默认 C 盘即可（磁盘紧张可改「安装位置」，但 Installer 本体、.NET SDK、部分 SDK/运行时仍固定在 C 盘）。
 
-      ![VS Installer 勾选工作负载](/diagrams/01-cpp/vs-install.svg)
+      ![VS Installer 勾选工作负载](/diagrams/002-cpp/vs-install.svg)
 
    2. **② 创建项目**：打开 VS →「创建新项目」→ 模板选「控制台应用」→ 填项目名称与位置 →「创建」，得到 `main.cpp` 与解决方案 `.sln`（以后双击 .sln 即可重新打开项目）。
 
-      ![创建控制台应用项目](/diagrams/01-cpp/vs-new-project.svg)
+      ![创建控制台应用项目](/diagrams/002-cpp/vs-new-project.svg)
 
    3. **③ 编写代码**：在 `main.cpp` 里写第一个程序，`std::cout` 会把内容打印到控制台窗口。
 
-      ![编写 main.cpp](/diagrams/01-cpp/vs-write-code.svg)
+      ![编写 main.cpp](/diagrams/002-cpp/vs-write-code.svg)
 
    4. **④ 运行代码**：`Ctrl+F5`「开始执行（不调试）」，控制台窗口看到打印输出。
 
-      ![运行代码，控制台看打印输出](/diagrams/01-cpp/vs-run.svg)
+      ![运行代码，控制台看打印输出](/diagrams/002-cpp/vs-run.svg)
 
    5. **⑤ 输出 .exe**：菜单「生成 → 生成解决方案」（Ctrl+Shift+B），产物在 `项目名\x64\Debug\项目名.exe`，双击即可运行。窗口一闪而过的话，用 Ctrl+F5「开始执行（不调试）」。
 
-      ![生成 exe 并运行](/diagrams/01-cpp/vs-build-exe.svg)
+      ![生成 exe 并运行](/diagrams/002-cpp/vs-build-exe.svg)
 
    :::

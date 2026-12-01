@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" width="720" height="370">
+  <rect width="720" height="370" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">平面直角坐标系（2D）</text>
+
+  <!-- 坐标轴 -->
+  <line x1="70" y1="250" x2="668" y2="250" stroke="#495057" stroke-width="2"/>
+  <path d="M 676 250 l -12 -6 l 0 12 z" fill="#495057"/>
+  <line x1="300" y1="330" x2="300" y2="52" stroke="#495057" stroke-width="2"/>
+  <path d="M 300 44 l -6 12 l 12 0 z" fill="#495057"/>
+  <text x="684" y="256" font-family="Consolas, monospace" font-size="15" font-weight="600" fill="#495057">x</text>
+  <text x="307" y="50" font-family="Consolas, monospace" font-size="15" font-weight="600" fill="#495057">y</text>
+  <text x="282" y="270" font-family="Consolas, monospace" font-size="15" font-weight="600" fill="#495057">O</text>
+
+  <!-- x 轴刻度 -->
+  <g stroke="#495057" stroke-width="1.5">
+    <line x1="350" y1="244" x2="350" y2="256"/>
+    <line x1="400" y1="244" x2="400" y2="256"/>
+    <line x1="450" y1="244" x2="450" y2="256"/>
+    <line x1="250" y1="244" x2="250" y2="256"/>
+    <line x1="200" y1="244" x2="200" y2="256"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="13" fill="#868e96" text-anchor="middle">
+    <text x="350" y="272">1</text>
+    <text x="400" y="272">2</text>
+    <text x="450" y="272">3</text>
+    <text x="250" y="272">-1</text>
+    <text x="200" y="272">-2</text>
+  </g>
+
+  <!-- y 轴刻度 -->
+  <g stroke="#495057" stroke-width="1.5">
+    <line x1="294" y1="200" x2="306" y2="200"/>
+    <line x1="294" y1="150" x2="306" y2="150"/>
+    <line x1="294" y1="100" x2="306" y2="100"/>
+    <line x1="294" y1="300" x2="306" y2="300"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="13" fill="#868e96" text-anchor="end">
+    <text x="288" y="204">1</text>
+    <text x="288" y="154">2</text>
+    <text x="288" y="104">3</text>
+    <text x="288" y="304">-1</text>
+  </g>
+
+  <!-- 点 P(2, 3) 与投影虚线 -->
+  <line x1="400" y1="100" x2="400" y2="250" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="400" y1="100" x2="300" y2="100" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="400" cy="100" r="6" fill="#1971c2"/>
+  <text x="412" y="92" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#1971c2">P(2, 3)</text>
+
+  <!-- 四象限标注 -->
+  <g font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" fill="#ced4da">
+    <text x="560" y="140">I</text>
+    <text x="120" y="140">II</text>
+    <text x="120" y="310">III</text>
+    <text x="560" y="310">IV</text>
+  </g>
+
+  <!-- 说明 -->
+  <text x="24" y="348" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">两条互相垂直的数轴交于原点 O；x 向右为正、y 向上为正；点 P 的坐标 (x, y) 是向两轴作垂线的读数。</text>
+</svg>

@@ -8,10 +8,9 @@ title: CG · 图形学学习笔记
 CG/
 ├── docs/
 │   ├── notes/
-│   │   ├── 01-cpp/
-│   │   ├── 02-math/
-│   │   ├── 03-renderer/
-│   │   └── 04-unreal/
+│   │   ├── 001-theory/（图形学理论：math.md）
+│   │   ├── 002-cpp/
+│   │   └── roadmap.md
 │   ├── public/diagrams/
 │   ├── scripts/
 │   └── .vitepress/

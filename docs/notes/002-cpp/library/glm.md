@@ -46,7 +46,7 @@ title: "GLM 数学库"
 
    下载库源码/预编译包 → 项目右键「属性」→ 左侧 C/C++ → 常规 →「附加包含目录」填头文件路径。头文件库（如 glm）只加包含目录即可；预编译静态库还要加「链接器 → 常规 → 附加库目录」和「链接器 → 输入 → 附加依赖项」（.lib 文件名）。注意左上角「配置」下拉：Debug / Release、x86 / x64 要分别配。
 
-   ![项目属性页配置附加包含目录](/diagrams/01-cpp/vs-include-dir.svg)
+   ![项目属性页配置附加包含目录](/diagrams/002-cpp/vs-include-dir.svg)
 
    #### 2. 编码：
 
@@ -150,14 +150,8 @@ title: "GLM 数学库"
      "configurations": [
        {
          "name": "Win32",
-         "includePath": [
-           "${workspaceFolder}/**",
-           "${workspaceFolder}/build/_deps/glm-src"
-         ],
-         "defines": [
-           "_UNICODE",
-           "UNICODE"
-         ],
+         "includePath": ["${workspaceFolder}/**", "${workspaceFolder}/build/_deps/glm-src"],
+         "defines": ["_UNICODE", "UNICODE"],
          "windowsSdkVersion": "10.0.26100.0",
          "compilerPath": "D:/Apps/VS/App/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe",
          "cStandard": "c17",
@@ -185,7 +179,7 @@ title: "GLM 数学库"
 
    #### 1. 原理图：
 
-   ![角度 θ 对应的圆上点的 xy 坐标](/diagrams/01-cpp/glm-sin-cos.svg)
+   ![角度 θ 对应的圆上点的 xy 坐标](/diagrams/002-cpp/glm-sin-cos.svg)
 
    #### 2. 编码：
 
@@ -212,3 +206,34 @@ title: "GLM 数学库"
    :::
 
 ## Vector 向量
+
+1. 如何声明二维、三维、四维向量？
+
+   ::: details 查看答案
+
+   ```c++
+   #include <iostream>
+   #include <glm/glm.hpp>
+
+   int main()
+   {
+       glm::vec2 v2(1.0f, 2.0f);             // 二维：x, y
+       glm::vec3 v3(1.0f, 2.0f, 3.0f);       // 三维：x, y, z
+       glm::vec4 v4(1.0f, 2.0f, 3.0f, 4.0f); // 四维：x, y, z, w
+
+       std::cout << "v2 = (" << v2.x << ", " << v2.y << ")\n";
+       std::cout << "v3 = (" << v3.x << ", " << v3.y << ", " << v3.z << ")\n";
+       std::cout << "v4 = (" << v4.x << ", " << v4.y << ", " << v4.z << ", " << v4.w << ")\n";
+       return 0;
+   }
+   ```
+
+   输出：
+
+   ```
+   v2 = (1, 2)
+   v3 = (1, 2, 3)
+   v4 = (1, 2, 3, 4)
+   ```
+
+   :::
