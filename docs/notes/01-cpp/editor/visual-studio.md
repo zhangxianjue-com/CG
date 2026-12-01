@@ -80,29 +80,3 @@ title: "Visual Studio 编辑器"
       ![生成 exe 并运行](/diagrams/01-cpp/vs-build-exe.svg)
 
    :::
-
-4. 如何引用 C++ 第三方库（如 glm）？
-
-   ::: details 查看答案
-
-   #### 1. **手动配置 VS 项目属性（.sln 项目）**：
-
-   下载库源码/预编译包 → 项目右键「属性」→ 左侧 C/C++ → 常规 →「附加包含目录」填头文件路径。头文件库（如 glm）只加包含目录即可；预编译静态库还要加「链接器 → 常规 → 附加库目录」和「链接器 → 输入 → 附加依赖项」（.lib 文件名）。注意左上角「配置」下拉：Debug / Release、x86 / x64 要分别配。
-
-   ![项目属性页配置附加包含目录](/diagrams/01-cpp/vs-include-dir.svg)
-
-   #### 2. 编码：
-
-   ```C++
-   #include <iostream>
-   #include <glm/glm.hpp>
-
-   int main()
-   {
-      glm::vec3 v1(1.0f, 2.0f, 3.0f);
-      std::cout << "v1 = (" << v1.x << ", " << v1.y << ", " << v1.z << ")\n";
-      return 0;
-   }
-   ```
-
-   :::

@@ -122,11 +122,12 @@ title: "VS Code 编辑器"
       - `preLaunchTask`：「编译 main.cpp」必须与 tasks.json 的 `label` **完全一致**——F5 时先自动编译，编译成功才启动调试
 
    4. **④ 打断点调试**：在 `main.cpp` 行号左侧单击打红点 → `F5` 启动 → 自动编译并停在断点；`F10` 逐过程 / `F11` 逐语句单步，左侧面板查看变量与调用堆栈。改完代码再按 `F5`，自动重新编译后再进调试。
-      :::
+
+   :::
 
 ## 配置开发环境
 
-1. 如何配置 C++ 开发环境？
+1. 如何配置 C++ 开发环境（纯 cl 路线）？
 
    ::: details 查看答案
    从零到能一键编译、断点调试并输出 `.exe`，共 7 步：**安装环境 → 配置终端 → 创建项目 → 编写代码 → 一键编译（tasks.json）→ F5 调试（launch.json）→ 输出 .exe**。
@@ -161,7 +162,7 @@ title: "VS Code 编辑器"
 
       ![新建文件夹与 main.cpp](/diagrams/01-cpp/vscode-new-project.svg)
 
-   4. **④ 编写代码**：在 `main.cpp` 里写第一个程序，`std::cout` 打印一行；C/C++ 扩展提供自动补全。
+   4. **④ 编写代码**：在 `main.cpp` 里写第一个程序。
 
       ```c++
       #include <iostream>

@@ -1,15 +1,17 @@
 #include <iostream>
 #include <glm/glm.hpp>
 
-
 int main()
 {
-    glm::vec2 v1(1.0f, 2.0f);
-    glm::vec3 v2(1.0f, 2.0f, 3.0f);
-    glm::vec4 v4(1.0f, 2.0f, 3.0f, 4.0f);   // 四维向量：x y z w
-    std::cout << "v1: " << v1.x << ", " << v1.y << std::endl;
-    std::cout << "v2: " << v2.x << ", " << v2.y << ", " << v2.z << std::endl;
-    std::cout << "v4: " << v4.x << ", " << v4.y << ", " << v4.z << ", " << v4.w << std::endl;
+    // ① 角度 → 弧度（GLM 三角函数只认弧度）
+    float theta = glm::radians(30.0f);   // 30° → 0.5236 弧度
+
+    // ② 计算单位圆上的点 P(cosθ, sinθ)
+    glm::vec2 P(glm::cos(theta), glm::sin(theta));
+    
+    // 输出：vec2(0.866025, 0.500000) 
+    std::cout << "P: (" << P.x << ", " << P.y << ")" << std::endl; 
+
     std::cin.get();  // 等按一下回车再退出
     return 0;
 }

@@ -11,9 +11,8 @@ FetchContent_MakeAvailable(glm)                 # 下载并纳入构建
    
 add_executable(vscode-glm main.cpp)
 
-target_compile_features(vscode-glm PRIVATE cxx_std_20)  # std::format 需要 C++20
 
-target_link_libraries(vscode-glm PRIVATE glm::glm) # 链接：目标名是第 11 行的 vscode-glm
+target_link_libraries(vscode-glm PRIVATE glm::glm) # 链接：目标名是上面 add_executable 定义的 vscode-glm
 
 # 源文件是 UTF-8（中文注释/字符串）：MSVC 默认按系统代码页 GBK 解释会报 C4819
 if(MSVC)
