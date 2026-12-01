@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300">
+  <rect width="720" height="300" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">图形学常用三角函数一览（sin/cos 之外）</text>
+
+  <!-- 卡片 1：tan -->
+  <rect x="20" y="60" width="160" height="170" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+  <text x="36" y="90" font-family="Consolas, monospace" font-size="16" font-weight="600" fill="#1971c2">tanθ</text>
+  <text x="36" y="116" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#495057">对边 / 邻边</text>
+  <text x="36" y="148" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">透视投影：</text>
+  <text x="36" y="168" font-family="Consolas, monospace" font-size="12" fill="#343a40">tan(FOV/2)</text>
+  <text x="36" y="196" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#868e96">视角 → 投影面尺寸</text>
+
+  <!-- 卡片 2：atan2 -->
+  <rect x="192" y="60" width="160" height="170" rx="8" fill="#e7f5ff" stroke="#1971c2"/>
+  <text x="208" y="90" font-family="Consolas, monospace" font-size="16" font-weight="600" fill="#1971c2">atan2(y, x)</text>
+  <text x="208" y="116" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#495057">向量 → 角度</text>
+  <text x="208" y="148" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">最常用：</text>
+  <text x="208" y="168" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#343a40">朝向、旋转角、</text>
+  <text x="208" y="186" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#343a40">极坐标 θ</text>
+  <text x="208" y="212" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#868e96">自动处理象限</text>
+
+  <!-- 卡片 3：acos -->
+  <rect x="364" y="60" width="160" height="170" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+  <text x="380" y="90" font-family="Consolas, monospace" font-size="16" font-weight="600" fill="#1971c2">acos</text>
+  <text x="380" y="116" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#495057">余弦 → 角度</text>
+  <text x="380" y="148" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">点乘反推夹角：</text>
+  <text x="380" y="168" font-family="Consolas, monospace" font-size="12" fill="#343a40">acos(dot)</text>
+  <text x="380" y="196" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#e8590c">⚠ 先 clamp 到 [-1,1]</text>
+  <text x="380" y="214" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#868e96">否则 NaN</text>
+
+  <!-- 卡片 4：asin -->
+  <rect x="536" y="60" width="164" height="170" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+  <text x="552" y="90" font-family="Consolas, monospace" font-size="16" font-weight="600" fill="#1971c2">asin</text>
+  <text x="552" y="116" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#495057">正弦 → 角度</text>
+  <text x="552" y="148" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">用得较少</text>
+  <text x="552" y="176" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#868e96">偶尔球坐标</text>
+  <text x="552" y="194" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#868e96">反解极角</text>
+
+  <!-- 底部说明 -->
+  <text x="24" y="262" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">优先级：sin/cos（旋转）→ atan2（方向转角度）→ tan（透视投影）→ acos（夹角，记得 clamp）。</text>
+  <text x="24" y="282" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">双曲函数 sinh/cosh/tanh 在图形学中基本用不到，可先跳过。</text>
+</svg>

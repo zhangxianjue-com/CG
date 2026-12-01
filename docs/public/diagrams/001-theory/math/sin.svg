@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">sinθ：单位圆上点的 y 坐标 = 正弦波形</text>
+
+  <!-- 左面板：单位圆 -->
+  <rect x="20" y="56" width="310" height="264" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+
+  <!-- 坐标轴 -->
+  <line x1="60" y1="210" x2="300" y2="210" stroke="#adb5bd" stroke-width="1.5"/>
+  <line x1="170" y1="100" x2="170" y2="320" stroke="#adb5bd" stroke-width="1.5"/>
+  <text x="272" y="110" font-family="Consolas, monospace" font-size="12" fill="#868e96">1</text>
+  <text x="176" y="322" font-family="Consolas, monospace" font-size="12" fill="#868e96">-1</text>
+
+  <!-- 单位圆 -->
+  <circle cx="170" cy="210" r="100" fill="none" stroke="#dee2e6" stroke-width="2"/>
+
+  <!-- 角度 θ 射线到 P -->
+  <line x1="170" y1="210" x2="234" y2="133" stroke="#495057" stroke-width="2"/>
+  <circle cx="234" cy="133" r="5" fill="#495057"/>
+  <text x="242" y="128" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">P</text>
+
+  <!-- cosθ 水平线段 -->
+  <line x1="170" y1="210" x2="234" y2="210" stroke="#e8590c" stroke-width="3"/>
+  <text x="180" y="228" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#e8590c">cosθ</text>
+
+  <!-- sinθ 垂直线段 -->
+  <line x1="234" y1="133" x2="234" y2="210" stroke="#2f9e44" stroke-width="3"/>
+  <text x="240" y="176" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#2f9e44">sinθ</text>
+
+  <!-- 角度弧 -->
+  <path d="M 205 210 A 35 35 0 0 0 192.5 183" fill="none" stroke="#e8590c" stroke-width="1.5"/>
+  <text x="208" y="196" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" font-style="italic" fill="#e8590c">θ</text>
+
+  <text x="40" y="300" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#868e96">圆半径 = 1：sinθ 就是垂线段长度</text>
+
+  <!-- 右面板：正弦曲线 -->
+  <rect x="350" y="56" width="350" height="264" rx="8" fill="#ffffff" stroke="#dee2e6"/>
+
+  <!-- 坐标轴 -->
+  <line x1="370" y1="210" x2="690" y2="210" stroke="#adb5bd" stroke-width="1.5"/>
+  <path d="M 696 210 l -9 -5 l 0 10 z" fill="#adb5bd"/>
+  <line x1="370" y1="110" x2="370" y2="310" stroke="#adb5bd" stroke-width="1.5"/>
+  <path d="M 370 104 l -5 9 l 10 0 z" fill="#adb5bd"/>
+  <text x="680" y="232" font-family="Consolas, monospace" font-size="12" fill="#868e96">θ</text>
+  <text x="352" y="112" font-family="Consolas, monospace" font-size="12" fill="#868e96">1</text>
+  <text x="349" y="318" font-family="Consolas, monospace" font-size="12" fill="#868e96">-1</text>
+
+  <!-- 正弦曲线：0→2π -->
+  <path d="M 370 210
+           L 382 187 L 395 165 L 407 146 L 420 132 L 432 123 L 445 120
+           L 457 123 L 470 132 L 482 146 L 495 165 L 507 187 L 520 210
+           L 532 233 L 545 255 L 557 274 L 570 288 L 582 297 L 595 300
+           L 607 297 L 620 288 L 632 274 L 645 255 L 657 233 L 670 210"
+        fill="none" stroke="#2f9e44" stroke-width="2.5"/>
+
+  <!-- 关键点 -->
+  <circle cx="445" cy="120" r="4" fill="#2f9e44"/>
+  <circle cx="595" cy="300" r="4" fill="#2f9e44"/>
+  <line x1="445" y1="120" x2="445" y2="210" stroke="#dee2e6" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="520" y1="210" x2="520" y2="212" stroke="#dee2e6" stroke-width="1"/>
+
+  <!-- 轴标签 -->
+  <g font-family="Consolas, monospace" font-size="12" fill="#868e96" text-anchor="middle">
+    <text x="370" y="330">0</text>
+    <text x="445" y="330">90°</text>
+    <text x="520" y="330">180°</text>
+    <text x="595" y="330">270°</text>
+    <text x="670" y="330">360°</text>
+  </g>
+  <text x="604" y="132" font-family="Consolas, monospace" font-size="12" fill="#2f9e44">峰值 1</text>
+  <text x="604" y="292" font-family="Consolas, monospace" font-size="12" fill="#2f9e44">谷值 -1</text>
+
+  <!-- 底部说明 -->
+  <text x="24" y="348" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">角度从 0° 转到 360°（一圈）：y 坐标 0 → 1 → 0 → −1 → 0，画出一个完整正弦波。</text>
+  <text x="24" y="368" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">值域 [−1, 1]，周期 360°（2π）；常见值：sin 0°=0、sin 30°=0.5、sin 45°≈0.707、sin 90°=1。</text>
+</svg>

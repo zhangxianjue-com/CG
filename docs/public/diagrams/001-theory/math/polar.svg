@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">极坐标系与平面直角坐标系：同一套底子</text>
+
+  <!-- 左侧画布 -->
+  <rect x="20" y="56" width="420" height="264" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+
+  <!-- x 轴（极轴） -->
+  <line x1="60" y1="260" x2="400" y2="260" stroke="#495057" stroke-width="2"/>
+  <path d="M 408 260 l -11 -6 l 0 12 z" fill="#495057"/>
+  <text x="414" y="256" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#495057">x</text>
+  <text x="398" y="280" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#868e96">极轴方向</text>
+
+  <!-- y 轴 -->
+  <line x1="80" y1="288" x2="80" y2="100" stroke="#495057" stroke-width="2"/>
+  <path d="M 80 92 l -6 12 l 12 0 z" fill="#495057"/>
+  <text x="86" y="102" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#495057">y</text>
+
+  <!-- 极点 -->
+  <circle cx="80" cy="260" r="4.5" fill="#495057"/>
+  <text x="60" y="286" font-family="Consolas, monospace" font-size="14" font-weight="600" fill="#495057">O</text>
+
+  <!-- 极坐标：半径射线到 P -->
+  <line x1="80" y1="260" x2="245" y2="146" stroke="#1971c2" stroke-width="2.5"/>
+  <circle cx="245" cy="146" r="5.5" fill="#1971c2"/>
+  <text x="254" y="140" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#1971c2">P(r, θ)</text>
+  <text x="148" y="190" font-family="Consolas, monospace" font-size="15" font-weight="600" fill="#1971c2">r</text>
+
+  <!-- 角度弧 -->
+  <path d="M 150 260 A 70 70 0 0 0 137.6 220" fill="none" stroke="#e8590c" stroke-width="2"/>
+  <text x="158" y="242" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-style="italic" fill="#e8590c">θ</text>
+
+  <!-- 直角坐标投影：P 到 x 轴 -->
+  <line x1="245" y1="146" x2="245" y2="260" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="240" y1="260" x2="250" y2="260" stroke="#495057" stroke-width="1.5"/>
+  <text x="206" y="282" font-family="Consolas, monospace" font-size="12" fill="#868e96">x = r·cosθ</text>
+
+  <!-- 直角坐标投影：P 到 y 轴 -->
+  <line x1="245" y1="146" x2="80" y2="146" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="80" y1="141" x2="80" y2="151" stroke="#495057" stroke-width="1.5"/>
+  <text x="92" y="140" font-family="Consolas, monospace" font-size="12" fill="#868e96">y = r·sinθ</text>
+
+  <!-- 右侧说明面板 -->
+  <rect x="460" y="56" width="240" height="264" rx="8" fill="#e7f5ff" stroke="#1971c2"/>
+  <text x="478" y="86" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#1971c2">两套坐标、同一个点</text>
+  <text x="478" y="118" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" fill="#343a40">直角坐标：P(x, y)</text>
+  <text x="478" y="144" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" fill="#343a40">极坐标：P(r, θ)</text>
+  <text x="478" y="172" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">极轴就是 x 轴正方向</text>
+  <text x="478" y="210" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#1971c2">互换公式：</text>
+  <text x="478" y="234" font-family="Consolas, monospace" font-size="13" fill="#343a40">x = r·cosθ</text>
+  <text x="478" y="256" font-family="Consolas, monospace" font-size="13" fill="#343a40">y = r·sinθ</text>
+  <text x="478" y="284" font-family="Consolas, monospace" font-size="13" fill="#343a40">r = √(x²+y²)</text>
+  <text x="478" y="306" font-family="Consolas, monospace" font-size="13" fill="#343a40">θ = atan2(y, x)</text>
+
+  <!-- 底部说明 -->
+  <text x="24" y="348" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">虚线投影：P 向 x 轴作垂线得到 x = r·cosθ，向 y 轴作垂线得到 y = r·sinθ。</text>
+  <text x="24" y="368" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">极坐标适合描述旋转、圆周与方向；直角坐标适合描述位置加减。</text>
+</svg>

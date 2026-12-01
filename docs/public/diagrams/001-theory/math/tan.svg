@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">tanθ：对边 / 邻边 = sinθ / cosθ</text>
+
+  <!-- 左面板：单位圆切线定义 -->
+  <rect x="20" y="56" width="310" height="264" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+
+  <!-- 坐标轴 -->
+  <line x1="60" y1="210" x2="290" y2="210" stroke="#adb5bd" stroke-width="1.5"/>
+  <line x1="150" y1="100" x2="150" y2="320" stroke="#adb5bd" stroke-width="1.5"/>
+
+  <!-- 单位圆 -->
+  <circle cx="150" cy="210" r="100" fill="none" stroke="#dee2e6" stroke-width="2"/>
+
+  <!-- 切线 x = 1 -->
+  <line x1="250" y1="110" x2="250" y2="310" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="256" y="300" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#868e96">x = 1</text>
+
+  <!-- 射线穿过圆到切线 -->
+  <line x1="150" y1="210" x2="250" y2="91" stroke="#495057" stroke-width="2"/>
+  <circle cx="214" cy="133" r="4.5" fill="#495057"/>
+  <text x="196" y="126" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">P</text>
+  <circle cx="250" cy="91" r="4.5" fill="#e8590c"/>
+
+  <!-- tanθ 切线长度 -->
+  <line x1="250" y1="210" x2="250" y2="91" stroke="#e8590c" stroke-width="3.5"/>
+  <text x="258" y="150" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#e8590c">tanθ</text>
+
+  <!-- 角度弧 -->
+  <path d="M 180 210 A 30 30 0 0 0 169.3 187" fill="none" stroke="#2f9e44" stroke-width="1.5"/>
+  <text x="184" y="198" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" font-style="italic" fill="#2f9e44">θ</text>
+
+  <text x="40" y="300" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#868e96">射线与 x=1 切线的交点高度 = tanθ</text>
+
+  <!-- 右面板：正切曲线 -->
+  <rect x="350" y="56" width="350" height="264" rx="8" fill="#ffffff" stroke="#dee2e6"/>
+
+  <!-- 坐标轴 -->
+  <line x1="360" y1="210" x2="690" y2="210" stroke="#adb5bd" stroke-width="1.5"/>
+  <path d="M 696 210 l -9 -5 l 0 10 z" fill="#adb5bd"/>
+  <line x1="360" y1="70" x2="360" y2="330" stroke="#adb5bd" stroke-width="1.5"/>
+  <text x="678" y="232" font-family="Consolas, monospace" font-size="12" fill="#868e96">θ</text>
+
+  <!-- 渐近线 -->
+  <line x1="520" y1="70" x2="520" y2="330" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="680" y1="70" x2="680" y2="330" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="506" y="86" font-family="Consolas, monospace" font-size="11" fill="#868e96">90°</text>
+  <text x="666" y="86" font-family="Consolas, monospace" font-size="11" fill="#868e96">270°</text>
+
+  <!-- 正切曲线（裁剪到 ±3） -->
+  <path d="M 378 320
+           L 387 279 L 400 250 L 413 233 L 427 221 L 440 210
+           L 453 199 L 467 187 L 480 170 L 493 141 L 502 100 L 504 90"
+        fill="none" stroke="#e8590c" stroke-width="2.5"/>
+  <path d="M 536 330
+           L 547 279 L 560 250 L 573 233 L 587 221 L 600 210
+           L 613 199 L 627 187 L 640 170 L 653 141 L 662 100 L 664 90"
+        fill="none" stroke="#e8590c" stroke-width="2.5"/>
+
+  <!-- 轴标签 -->
+  <g font-family="Consolas, monospace" font-size="12" fill="#868e96" text-anchor="middle">
+    <text x="360" y="330">-90°</text>
+    <text x="440" y="330">0</text>
+    <text x="520" y="330">90°</text>
+    <text x="600" y="330">180°</text>
+    <text x="680" y="330">270°</text>
+  </g>
+  <text x="344" y="174" font-family="Consolas, monospace" font-size="11" fill="#868e96">1</text>
+  <text x="341" y="254" font-family="Consolas, monospace" font-size="11" fill="#868e96">-1</text>
+
+  <!-- 底部说明 -->
+  <text x="24" y="348" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">周期 180°（π），90°、270° 处无定义（竖直渐近线），值域 (−∞, +∞)。</text>
+  <text x="24" y="368" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">图形学用途：透视投影 tan(FOV/2)（视野角 → 投影面尺寸）、直线斜率；角度接近 90° 时数值爆炸。</text>
+</svg>
