@@ -7,6 +7,7 @@ export default defineConfig({
   title: "CG · 图形学学习笔记",
   description: "从零学习计算机图形学：路线图、笔记与渲染引擎",
   markdown: {
+    math: true,
     config: (md) => {
       md.use(treePlugin);
     },
@@ -19,10 +20,6 @@ export default defineConfig({
       { text: "GitHub", link: "https://github.com/zhangxianjue-com/CG" },
     ],
     sidebar: [
-      {
-        text: "学习路线",
-        items: [{ text: "CG · 图形学学习路线图", link: "/notes/roadmap" }],
-      },
       {
         text: "基础知识",
         items: [
@@ -50,7 +47,6 @@ export default defineConfig({
                   { text: "模块化编程", link: "/notes/002-cpp/coding/module" },
                 ],
               },
-
               {
                 text: "项目构建",
                 items: [

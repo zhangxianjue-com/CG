@@ -2,46 +2,23 @@
 title: CG · 图形学学习笔记
 ---
 
-# Overview 总览
+> C++ 基础 → 数学与 GLM → 光栅化 / 光线追踪 → GPU 实时渲染 → Unreal → 自研引擎整合
 
-```md
-CG/
-├── docs/
-│   ├── notes/
-│   │   ├── 001-theory/（图形学理论：math.md）
-│   │   ├── 002-cpp/
-│   │   └── roadmap.md
-│   ├── public/diagrams/
-│   ├── scripts/
-│   └── .vitepress/
-├── demos/
-│   └── phase1-GLM/
-└── tools/
-    └── publisher-cpp/
-```
+![学习路线流程图](/diagrams/01-roadmap/learning-path.svg)
 
-# FAQ 常见问题
+1. **阶段 0 · C++ 基础与工具链**：语言（数据类型 · 语句 · OOP · 模块化）+ 编辑器 · 编译器 · CMake · vcpkg——笔记在 [002-cpp](/notes/002-cpp/coding/compiler)。
+2. **阶段 1 · 数学基础与 GLM**：坐标系 · 三角函数 · 向量与矩阵，用 GLM 写代码验证——笔记在 [001-theory/math](/notes/001-theory/math)。
+3. **阶段 2 · 光栅化 / 光线追踪（并行）**：2a 软件光栅化（tinyrenderer：三角形填充 · Z-buffer · 纹理 · 着色）；2b CPU 光线追踪（RT in One Weekend：光线求交 · 材质 · 相机 → PPM）。先跑通一条出图，另一条作对照。
+4. **阶段 3 · GPU 实时渲染**：OpenGL（learnopengl）：图形管线 · Shader · 光照 · 模型加载。
+5. **阶段 4 · Unreal 引擎**：先概念实战、再源码进阶，分八步：
+   1. **引擎上手**：Epic Games Launcher 安装 UE5 → 编辑器基础操作（视口导航 · 关卡/内容浏览器）→ 跑通官方示例项目。
+   2. **材质系统**：材质编辑器（节点式着色器）· 材质实例/参数集 · PBR 基础（金属度/粗糙度）。
+   3. **蓝图**：可视化脚本——变量/事件图/函数，先纯蓝图做小交互。
+   4. **后处理与渲染管线**：后处理体积（Bloom · 景深 · 色调映射）· 延迟渲染概念 · Lumen/Nanite 初识。
+   5. **C++ 开发**：UE 的 C++ 工作流——UCLASS/UPROPERTY 宏 · .Build.cs 模块 · UBT 编译 · 蓝图与 C++ 混合（BlueprintNativeEvent）。
+   6. **实战产出**：材质 + 蓝图 + C++ 做一个可玩小场景（第三人称漫游 / 小游戏）。
+   7. **源码阅读前置**：C++ 高级特性（模板 · 宏 · 多线程）→ 反射系统（UCLASS/UPROPERTY · GC · UHT 代码生成）。
+   8. **源码阅读路线**：Gameplay（Actor 生命周期）→ Core（UObject · 容器 · 模块）→ Renderer（RDG · RHI · Shader 变体），问题驱动、不通读。
+6. **阶段 5 · 进阶：自研引擎整合**：光栅化 + 光线追踪双后端对照渲染——本项目的最终目标。
 
-1. 这个项目是做什么的？
-
-   从零重新学习计算机图形学：一边记笔记，一边写 demo，最终沉淀出一个小型渲染引擎。
-
-2. 学习路线分几个阶段？
-
-   5 个：0 C++ 与数学基础 → 1 CPU 光线追踪（RT in One Weekend 三部曲）→ 2 软件光栅化（tinyrenderer）→ 3 GPU 实时渲染（learnopengl）→ 4 引擎整合与进阶。
-
-3. 笔记写在哪里？
-
-   全部 Markdown 直接维护在 docs/notes/；构建产物提交进仓库，GitHub Pages 直接部署 main 分支的 /docs 文件夹。
-
-4. 配图 SVG 放在哪里？
-
-   docs/public/diagrams/，页面里用普通 md 图片语法引用。
-
-5. 怎么发布到线上？
-
-   桌面发布器 tools/yushu-project-management.exe「一键构建并发布」，或 npm run docs:build 手动铺产物；推送后约 1 分钟自动生效。
-
-6. 渲染引擎最后要做成什么样？
-
-   双后端对照渲染：同一份场景，光栅化与光线追踪两种实现互相对照验证。
+节奏：每阶段先读笔记 → 写 demo 验证 → 能看见结果再进入下一阶段。各阶段 demo 按编号在 demos/ 下推进。
