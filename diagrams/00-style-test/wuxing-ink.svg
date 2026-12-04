@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440">
+  <defs>
+    <!-- 宣纸纹理 -->
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="3" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.06"/>
+      </feComponentTransfer>
+    </filter>
+    <!-- 墨迹毛边 -->
+    <filter id="ink" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="11" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="4"/>
+      <feGaussianBlur stdDeviation="0.5"/>
+    </filter>
+    <!-- 淡墨晕染 -->
+    <filter id="ink-wash" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="5" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="7"/>
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <!-- 毛笔箭头 -->
+    <marker id="ink-arrow" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="13" refY="9" orient="auto">
+      <path d="M 0 0 L 18 9 L 0 18 L 4 9 Z" fill="#141414"/>
+    </marker>
+  </defs>
+
+  <!-- 宣纸底 -->
+  <rect width="720" height="440" fill="#f7f2e4"/>
+  <rect width="720" height="440" filter="url(#paper)"/>
+
+  <!-- 背景淡墨扫痕 -->
+  <g filter="url(#ink-wash)">
+    <path d="M 40 340 Q 150 300 250 330 Q 150 344 46 372 Z" fill="#141414" opacity="0.10"/>
+    <path d="M 480 60 Q 590 30 690 52 Q 600 62 492 90 Z" fill="#141414" opacity="0.10"/>
+  </g>
+
+  <!-- 内圈相克（五角星连线） -->
+  <g stroke="#141414" stroke-width="2.5" opacity="0.32" filter="url(#ink)" fill="none">
+    <line x1="342" y1="148" x2="400" y2="325"/>
+    <line x1="380" y1="340" x2="229" y2="230"/>
+    <line x1="237" y1="207" x2="423" y2="207"/>
+    <line x1="431" y1="230" x2="280" y2="340"/>
+    <line x1="260" y1="325" x2="318" y2="148"/>
+  </g>
+
+  <!-- 外圈相生（顺时针弧线箭头） -->
+  <g stroke="#141414" stroke-width="3.5" opacity="0.75" fill="none" filter="url(#ink)" stroke-linecap="round">
+    <path d="M 359 85 A 168 168 0 0 1 478 171" marker-end="url(#ink-arrow)"/>
+    <path d="M 496 227 A 168 168 0 0 1 451 367" marker-end="url(#ink-arrow)"/>
+    <path d="M 404 401 A 168 168 0 0 1 256 401" marker-end="url(#ink-arrow)"/>
+    <path d="M 209 367 A 168 168 0 0 1 164 227" marker-end="url(#ink-arrow)"/>
+    <path d="M 182 171 A 168 168 0 0 1 301 85" marker-end="url(#ink-arrow)"/>
+  </g>
+
+  <!-- 五行节点：木 火 土 金 水 -->
+  <g filter="url(#ink)">
+    <circle cx="330" cy="110" r="36" fill="#f7f2e4" stroke="#141414" stroke-width="5"/>
+    <circle cx="463" cy="207" r="36" fill="#f7f2e4" stroke="#141414" stroke-width="5"/>
+    <circle cx="412" cy="363" r="36" fill="#f7f2e4" stroke="#141414" stroke-width="5"/>
+    <circle cx="248" cy="363" r="36" fill="#f7f2e4" stroke="#141414" stroke-width="5"/>
+    <circle cx="197" cy="207" r="36" fill="#f7f2e4" stroke="#141414" stroke-width="5"/>
+  </g>
+  <g font-family="KaiTi, STKaiti, SimSun, serif" font-size="38" font-weight="700" fill="#141414" text-anchor="middle">
+    <text x="330" y="123">木</text>
+    <text x="463" y="220">火</text>
+    <text x="412" y="376">土</text>
+    <text x="248" y="376">金</text>
+    <text x="197" y="220">水</text>
+  </g>
+
+  <!-- 书法标题（竖排） -->
+  <text x="636" y="168" font-family="KaiTi, STKaiti, SimSun, serif" font-size="76" font-weight="700" fill="#141414" filter="url(#ink)">五</text>
+  <text x="636" y="258" font-family="KaiTi, STKaiti, SimSun, serif" font-size="76" font-weight="700" fill="#141414" filter="url(#ink)">行</text>
+
+  <!-- 印章 -->
+  <g transform="rotate(-2 640 352)">
+    <rect x="606" y="318" width="68" height="68" rx="4" fill="#b8442f" filter="url(#ink)"/>
+    <text x="622" y="362" font-family="KaiTi, STKaiti, SimSun, serif" font-size="26" fill="#f7f2e4">五</text>
+    <text x="650" y="362" font-family="KaiTi, STKaiti, SimSun, serif" font-size="26" fill="#f7f2e4">行</text>
+  </g>
+
+  <!-- 图例 -->
+  <text x="30" y="356" font-family="KaiTi, STKaiti, SimSun, serif" font-size="15" fill="#5c564a">外圈：相生（顺时针 木→火→土→金→水→木）</text>
+  <text x="30" y="380" font-family="KaiTi, STKaiti, SimSun, serif" font-size="15" fill="#5c564a">内线：相克（木克土 · 土克水 · 水克火 · 火克金 · 金克木）</text>
+
+  <!-- 墨点 -->
+  <g fill="#141414" filter="url(#ink)">
+    <circle cx="318" cy="404" r="3.5" opacity="0.6"/>
+    <circle cx="300" cy="392" r="2" opacity="0.4"/>
+    <circle cx="520" cy="120" r="2.5" opacity="0.45"/>
+  </g>
+
+  <!-- 底部注记 -->
+  <text x="30" y="420" font-family="KaiTi, STKaiti, SimSun, serif" font-size="14" fill="#8a8577">水墨风格样品 · 五行相生相克</text>
+</svg>

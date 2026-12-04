@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arr-o" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#e8590c"/></marker>
+  </defs>
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">向量取模：勾股定理算长度</text>
+
+  <rect x="20" y="56" width="420" height="264" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+  <line x1="60" y1="290" x2="420" y2="290" stroke="#adb5bd" stroke-width="1.5"/>
+  <line x1="120" y1="80" x2="120" y2="316" stroke="#adb5bd" stroke-width="1.5"/>
+
+  <line x1="120" y1="270" x2="326" y2="148" stroke="#e8590c" stroke-width="3.5" marker-end="url(#arr-o)"/>
+  <text x="206" y="188" font-family="Consolas, monospace" font-size="15" font-weight="600" fill="#e8590c">|v|</text>
+
+  <line x1="120" y1="270" x2="330" y2="270" stroke="#1971c2" stroke-width="2.5"/>
+  <line x1="330" y1="270" x2="330" y2="152" stroke="#2f9e44" stroke-width="2.5"/>
+  <text x="210" y="292" font-family="Consolas, monospace" font-size="13" fill="#1971c2">x</text>
+  <text x="338" y="216" font-family="Consolas, monospace" font-size="13" fill="#2f9e44">y</text>
+
+  <path d="M 330 258 L 318 258 L 318 270" fill="none" stroke="#adb5bd" stroke-width="1.5"/>
+  <circle cx="120" cy="270" r="4" fill="#495057"/>
+  <text x="102" y="288" font-family="Consolas, monospace" font-size="13" fill="#868e96">O</text>
+
+  <rect x="460" y="56" width="240" height="264" rx="8" fill="#e7f5ff" stroke="#1971c2"/>
+  <text x="478" y="86" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#1971c2">模长公式</text>
+  <text x="478" y="114" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">2D（勾股定理）：</text>
+  <text x="478" y="138" font-family="Consolas, monospace" font-size="13" fill="#343a40">|v| = √(x² + y²)</text>
+  <text x="478" y="172" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">3D：再加 z²</text>
+  <text x="478" y="196" font-family="Consolas, monospace" font-size="13" fill="#343a40">|v| = √(x²+y²+z²)</text>
+  <text x="478" y="234" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">模 = 箭头的长度（标量）</text>
+  <text x="478" y="258" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">两点距离：|B − A|</text>
+  <text x="478" y="288" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">GLM：glm::length(v)</text>
+
+  <text x="24" y="348" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">模是标量，恒 ≥ 0；只有零向量的模为 0。</text>
+  <text x="24" y="368" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">图形学用途：两点距离（碰撞/范围判断）、归一化的前置计算、比较长度时用长度平方省开方。</text>
+</svg>

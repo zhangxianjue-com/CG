@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360">
+  <rect width="720" height="360" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">sinθ / cosθ 的定义：单位圆（半径 = 1）</text>
+
+  <!-- 坐标轴 -->
+  <line x1="60" y1="210" x2="440" y2="210" stroke="#adb5bd" stroke-width="1"/>
+  <line x1="250" y1="40" x2="250" y2="350" stroke="#adb5bd" stroke-width="1"/>
+  <text x="432" y="214" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">x</text>
+  <text x="256" y="48" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">y</text>
+
+  <!-- 单位圆 -->
+  <circle cx="250" cy="210" r="140" fill="none" stroke="#dee2e6" stroke-width="2"/>
+
+  <!-- 角度弧 θ -->
+  <path d="M 390 210 A 140 140 0 0 0 357 120" fill="none" stroke="#e8590c" stroke-width="2"/>
+  <text x="322" y="198" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" fill="#e8590c" font-style="italic">θ</text>
+
+  <!-- cosθ 水平线段（邻边） -->
+  <line x1="250" y1="210" x2="357" y2="210" stroke="#e8590c" stroke-width="3"/>
+  <text x="286" y="232" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#e8590c">cosθ</text>
+
+  <!-- sinθ 垂直线段（对边） -->
+  <line x1="357" y1="210" x2="357" y2="120" stroke="#2f9e44" stroke-width="3"/>
+  <text x="366" y="168" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#2f9e44">sinθ</text>
+
+  <!-- 半径（斜边）= 1 -->
+  <line x1="250" y1="210" x2="357" y2="120" stroke="#1971c2" stroke-width="3"/>
+  <text x="276" y="162" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#1971c2">1</text>
+
+  <!-- 点与标注 -->
+  <circle cx="357" cy="120" r="5" fill="#1971c2"/>
+  <text x="368" y="118" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" fill="#343a40">P(cosθ, sinθ)</text>
+  <text x="236" y="230" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" fill="#495057">O</text>
+
+  <!-- 右侧说明面板 -->
+  <rect x="452" y="58" width="244" height="252" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+  <text x="468" y="86" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#495057">直角三角形定义</text>
+  <text x="468" y="118" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" fill="#1971c2">sinθ = 对边 / 斜边</text>
+  <text x="468" y="144" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" fill="#e8590c">cosθ = 邻边 / 斜边</text>
+  <text x="468" y="186" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" fill="#495057">斜边 = 半径 = 1，所以：</text>
+  <text x="468" y="210" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#2f9e44">sinθ = P 点的 y 坐标</text>
+  <text x="468" y="234" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#e8590c">cosθ = P 点的 x 坐标</text>
+  <text x="468" y="272" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">常见值：sin 0° = 0、sin 30° = 0.5、sin 90° = 1</text>
+  <text x="468" y="296" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">角度从 x 轴正方向逆时针起算</text>
+</svg>

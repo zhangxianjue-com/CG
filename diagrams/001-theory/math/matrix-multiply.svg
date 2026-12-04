@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">矩阵乘法：行 × 列，逐元素算点乘</text>
+
+  <rect x="20" y="56" width="420" height="264" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+
+  <text x="46" y="102" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">A（2×2）</text>
+  <rect x="46" y="112" width="44" height="44" fill="#ffe8cc" stroke="#e8590c" stroke-width="2"/>
+  <rect x="90" y="112" width="44" height="44" fill="#ffe8cc" stroke="#e8590c" stroke-width="2"/>
+  <rect x="46" y="156" width="44" height="44" fill="#ffffff" stroke="#adb5bd"/>
+  <rect x="90" y="156" width="44" height="44" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="68" y="140" font-family="Consolas, monospace" font-size="16" fill="#343a40" text-anchor="middle">1</text>
+  <text x="112" y="140" font-family="Consolas, monospace" font-size="16" fill="#343a40" text-anchor="middle">2</text>
+  <text x="68" y="184" font-family="Consolas, monospace" font-size="16" fill="#343a40" text-anchor="middle">3</text>
+  <text x="112" y="184" font-family="Consolas, monospace" font-size="16" fill="#343a40" text-anchor="middle">4</text>
+
+  <text x="146" y="172" font-family="Consolas, monospace" font-size="18" fill="#495057">×</text>
+
+  <text x="164" y="102" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">B（2×2）</text>
+  <rect x="164" y="112" width="44" height="44" fill="#d0ebff" stroke="#1971c2" stroke-width="2"/>
+  <rect x="208" y="112" width="44" height="44" fill="#ffffff" stroke="#adb5bd"/>
+  <rect x="164" y="156" width="44" height="44" fill="#d0ebff" stroke="#1971c2" stroke-width="2"/>
+  <rect x="208" y="156" width="44" height="44" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="186" y="140" font-family="Consolas, monospace" font-size="16" fill="#343a40" text-anchor="middle">5</text>
+  <text x="230" y="140" font-family="Consolas, monospace" font-size="16" fill="#343a40" text-anchor="middle">6</text>
+  <text x="186" y="184" font-family="Consolas, monospace" font-size="16" fill="#343a40" text-anchor="middle">7</text>
+  <text x="230" y="184" font-family="Consolas, monospace" font-size="16" fill="#343a40" text-anchor="middle">8</text>
+
+  <text x="262" y="172" font-family="Consolas, monospace" font-size="18" fill="#495057">=</text>
+
+  <text x="282" y="102" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">C（2×2）</text>
+  <rect x="282" y="112" width="44" height="44" fill="#d3f9d8" stroke="#2f9e44" stroke-width="2"/>
+  <rect x="326" y="112" width="44" height="44" fill="#ffffff" stroke="#adb5bd"/>
+  <rect x="282" y="156" width="44" height="44" fill="#ffffff" stroke="#adb5bd"/>
+  <rect x="326" y="156" width="44" height="44" fill="#ffffff" stroke="#adb5bd"/>
+  <text x="304" y="140" font-family="Consolas, monospace" font-size="16" fill="#343a40" text-anchor="middle">19</text>
+  <text x="348" y="140" font-family="Consolas, monospace" font-size="16" fill="#343a40" text-anchor="middle">22</text>
+  <text x="304" y="184" font-family="Consolas, monospace" font-size="16" fill="#343a40" text-anchor="middle">43</text>
+  <text x="348" y="184" font-family="Consolas, monospace" font-size="16" fill="#343a40" text-anchor="middle">50</text>
+
+  <text x="46" y="234" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#e8590c">c₁₁ = A 第 1 行 · B 第 1 列</text>
+  <text x="46" y="256" font-family="Consolas, monospace" font-size="13" fill="#495057">= 1×5 + 2×7 = 19</text>
+
+  <rect x="460" y="56" width="240" height="264" rx="8" fill="#e7f5ff" stroke="#1971c2"/>
+  <text x="478" y="86" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#1971c2">乘法规则</text>
+  <text x="478" y="114" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">形状：(m×n) × (n×p)</text>
+  <text x="478" y="134" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">      → (m×p)</text>
+  <text x="478" y="164" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">每个元素 = 左边行 · 右边列</text>
+  <text x="478" y="194" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#e8590c">⚠ 不满足交换律 AB ≠ BA</text>
+  <text x="478" y="224" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">矩阵 × 向量：</text>
+  <text x="478" y="246" font-family="Consolas, monospace" font-size="12" fill="#343a40">(2×2) × (2×1) = (2×1)</text>
+  <text x="478" y="274" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">结合律成立：(AB)C = A(BC)</text>
+  <text x="478" y="302" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#868e96">→ 变换可以先乘成 M 再乘顶点</text>
+
+  <text x="24" y="348" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">图形学核心操作：变换矩阵左乘列向量——一个 4×4 矩阵 × 4×1 顶点 = 变换后的顶点。</text>
+  <text x="24" y="368" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">用途：M = T·R·S 先合成一个矩阵，成千上万顶点各乘一次，而不是依次乘三个矩阵。</text>
+</svg>

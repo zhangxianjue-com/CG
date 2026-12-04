@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">逆矩阵 A⁻¹：乘回去变回单位矩阵</text>
+
+  <rect x="20" y="56" width="420" height="264" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+
+  <rect x="46" y="120" width="96" height="96" rx="6" fill="#ffffff" stroke="#adb5bd" stroke-width="2"/>
+  <text x="94" y="160" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="16" fill="#e8590c" text-anchor="middle">A</text>
+  <text x="94" y="190" font-family="Consolas, monospace" font-size="12" fill="#868e96" text-anchor="middle">det ≠ 0</text>
+
+  <text x="158" y="176" font-family="Consolas, monospace" font-size="18" fill="#495057">×</text>
+
+  <rect x="184" y="120" width="96" height="96" rx="6" fill="#ffffff" stroke="#adb5bd" stroke-width="2"/>
+  <text x="232" y="160" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="16" fill="#1971c2" text-anchor="middle">A⁻¹</text>
+  <text x="232" y="190" font-family="Consolas, monospace" font-size="12" fill="#868e96" text-anchor="middle">反变换</text>
+
+  <text x="296" y="176" font-family="Consolas, monospace" font-size="18" fill="#495057">=</text>
+
+  <rect x="322" y="120" width="96" height="96" rx="6" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+  <text x="370" y="160" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="16" fill="#2f9e44" text-anchor="middle">I</text>
+  <text x="370" y="190" font-family="Consolas, monospace" font-size="12" fill="#868e96" text-anchor="middle">单位矩阵</text>
+
+  <text x="46" y="256" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#495057">A · A⁻¹ = A⁻¹ · A = I</text>
+  <text x="46" y="280" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">逆矩阵存在 ⇔ 行列式 det(A) ≠ 0</text>
+
+  <rect x="460" y="56" width="240" height="264" rx="8" fill="#e7f5ff" stroke="#1971c2"/>
+  <text x="478" y="86" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#1971c2">要点</text>
+  <text x="478" y="116" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">作用：抵消一次变换（撤销）</text>
+  <text x="478" y="146" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">存在条件：方阵 + det ≠ 0</text>
+  <text x="478" y="176" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">旋转矩阵的特权：</text>
+  <text x="478" y="198" font-family="Consolas, monospace" font-size="12" fill="#343a40">A⁻¹ = Aᵀ（转置即可）</text>
+  <text x="478" y="230" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">GLM：glm::inverse(m)</text>
+  <text x="478" y="262" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">用途：视图矩阵求逆</text>
+  <text x="478" y="284" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">（世界位置 ↔ 相机坐标）</text>
+
+  <text x="24" y="348" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">直觉：A 是「加密」，A⁻¹ 是「解密」——先乘 A 再乘 A⁻¹，回到原样（I）。</text>
+  <text x="24" y="368" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">det = 0 的矩阵把空间压扁了（不可逆），比如缩放矩阵某一轴为 0。</text>
+</svg>

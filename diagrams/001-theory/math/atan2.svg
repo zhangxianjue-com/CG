@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">atan2(y, x)：由向量反推它与 +x 轴的夹角</text>
+
+  <!-- 左面板：向量与夹角 -->
+  <rect x="20" y="56" width="310" height="264" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+
+  <!-- 坐标轴 -->
+  <line x1="55" y1="215" x2="295" y2="215" stroke="#adb5bd" stroke-width="1.5"/>
+  <line x1="170" y1="100" x2="170" y2="320" stroke="#adb5bd" stroke-width="1.5"/>
+
+  <!-- 单位圆 -->
+  <circle cx="170" cy="215" r="95" fill="none" stroke="#dee2e6" stroke-width="2"/>
+
+  <!-- 向量 OP（第二象限） -->
+  <line x1="170" y1="215" x2="113" y2="139" stroke="#1971c2" stroke-width="2.5"/>
+  <path d="M 109 133 l 2 12 l 10 -6 z" fill="#1971c2"/>
+  <circle cx="113" cy="139" r="5" fill="#1971c2"/>
+  <text x="84" y="132" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#1971c2">P(x, y)</text>
+
+  <!-- 投影虚线 -->
+  <line x1="113" y1="139" x2="113" y2="215" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="113" y1="139" x2="170" y2="139" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="128" y="232" font-family="Consolas, monospace" font-size="12" fill="#868e96">x</text>
+  <text x="178" y="134" font-family="Consolas, monospace" font-size="12" fill="#868e96">y</text>
+
+  <!-- 角度弧：+x 轴 → OP -->
+  <path d="M 215 215 A 45 45 0 0 0 143 179" fill="none" stroke="#e8590c" stroke-width="2"/>
+  <text x="186" y="187" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-style="italic" fill="#e8590c">θ</text>
+  <text x="196" y="240" font-family="Consolas, monospace" font-size="12" fill="#e8590c">127°</text>
+
+  <text x="40" y="300" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#868e96">θ = atan2(y, x)：注意 y 在前、x 在后</text>
+
+  <!-- 右面板：说明 -->
+  <rect x="350" y="56" width="350" height="264" rx="8" fill="#e7f5ff" stroke="#1971c2"/>
+  <text x="368" y="86" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#1971c2">要点</text>
+  <text x="368" y="114" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">输入：向量分量 (x, y)</text>
+  <text x="368" y="138" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">输出：与 +x 轴的夹角（弧度）</text>
+  <text x="368" y="162" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">范围：(−180°, 180°]，四个象限都分得清</text>
+
+  <text x="368" y="196" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#1971c2">四象限示例：</text>
+  <g font-family="Consolas, monospace" font-size="13" fill="#343a40">
+    <text x="368" y="220">(1, 1)   → 45°</text>
+    <text x="500" y="220">(−1, 1)  → 135°</text>
+    <text x="368" y="242">(−1, −1) → −135°</text>
+    <text x="500" y="242">(1, −1)  → −45°</text>
+  </g>
+
+  <text x="368" y="274" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">为什么不用 atan：atan 只返回 (−90°, 90°)，</text>
+  <text x="368" y="292" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">分不清第二、三象限，x=0 时还会出错。</text>
+  <text x="368" y="312" font-family="Consolas, monospace" font-size="12" fill="#1971c2">std::atan2(y, x) / glm::atan(y, x)</text>
+
+  <!-- 底部说明 -->
+  <text x="24" y="348" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">图形学用途：物体朝向、旋转角、极坐标 θ、相机偏航角——凡是"知道方向向量、要角度"都用它。</text>
+  <text x="24" y="368" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">GLM 的返回值为弧度，配合 glm::degrees() 转成角度；参数顺序写反是最常见的 bug。</text>
+</svg>

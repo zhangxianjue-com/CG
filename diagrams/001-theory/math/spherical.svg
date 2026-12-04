@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">球坐标系 P(r, θ, φ) → 直角坐标 P(x, y, z)</text>
+
+  <!-- 左侧画布 -->
+  <rect x="20" y="56" width="420" height="264" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+
+  <!-- 球体轮廓 -->
+  <circle cx="225" cy="218" r="98" fill="none" stroke="#dee2e6" stroke-width="2"/>
+
+  <!-- 赤道（xy 平面大圆，虚线） -->
+  <ellipse cx="225" cy="218" rx="98" ry="25" fill="none" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <!-- z 轴（上） -->
+  <line x1="225" y1="218" x2="225" y2="100" stroke="#2f9e44" stroke-width="2"/>
+  <path d="M 225 92 l -6 12 l 12 0 z" fill="#2f9e44"/>
+  <text x="231" y="102" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#2f9e44">z</text>
+
+  <!-- y 轴（右） -->
+  <line x1="225" y1="218" x2="385" y2="218" stroke="#495057" stroke-width="2"/>
+  <path d="M 393 218 l -11 -6 l 0 12 z" fill="#495057"/>
+  <text x="390" y="212" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#495057">y</text>
+
+  <!-- x 轴（左下，朝观察者） -->
+  <line x1="225" y1="218" x2="153" y2="269" stroke="#1971c2" stroke-width="2"/>
+  <path d="M 147 274 l 12 -2 l -5 -10 z" fill="#1971c2"/>
+  <text x="136" y="282" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#1971c2">x</text>
+
+  <!-- 点 P 与半径 -->
+  <line x1="225" y1="218" x2="293" y2="148" stroke="#e8590c" stroke-width="2.5"/>
+  <circle cx="293" cy="148" r="5.5" fill="#e8590c"/>
+  <text x="300" y="138" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#343a40">P(x, y, z)</text>
+  <text x="244" y="172" font-family="Consolas, monospace" font-size="15" font-weight="600" fill="#e8590c">r</text>
+
+  <!-- P 到赤道面的投影 P′ -->
+  <line x1="293" y1="148" x2="293" y2="236" stroke="#e8590c" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="293" cy="236" r="4.5" fill="#495057"/>
+  <text x="300" y="248" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#343a40">P′</text>
+  <line x1="225" y1="218" x2="293" y2="236" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <!-- θ 角弧：+z 轴与 OP -->
+  <path d="M 225 168 A 50 50 0 0 1 260 182" fill="none" stroke="#2f9e44" stroke-width="2"/>
+  <text x="228" y="182" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-style="italic" fill="#2f9e44">θ</text>
+
+  <!-- φ 角弧：xy 平面内 +x 轴与 OP′ -->
+  <path d="M 199 237 Q 226 251 256 226" fill="none" stroke="#1971c2" stroke-width="2"/>
+  <text x="214" y="256" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-style="italic" fill="#1971c2">φ</text>
+
+  <!-- 原点 -->
+  <circle cx="225" cy="218" r="3.5" fill="#495057"/>
+  <text x="206" y="226" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#495057">O</text>
+
+  <!-- 辅助标注 -->
+  <text x="266" y="216" font-family="Consolas, monospace" font-size="11" fill="#868e96">r·sinθ</text>
+  <text x="299" y="196" font-family="Consolas, monospace" font-size="11" fill="#868e96">r·cosθ</text>
+
+  <!-- 右侧推导面板 -->
+  <rect x="460" y="56" width="240" height="264" rx="8" fill="#e7f5ff" stroke="#1971c2"/>
+  <text x="478" y="86" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#1971c2">换算公式</text>
+  <text x="478" y="114" font-family="Consolas, monospace" font-size="12.5" fill="#343a40">x = r·sinθ·cosφ</text>
+  <text x="478" y="136" font-family="Consolas, monospace" font-size="12.5" fill="#343a40">y = r·sinθ·sinφ</text>
+  <text x="478" y="158" font-family="Consolas, monospace" font-size="12.5" fill="#343a40">z = r·cosθ</text>
+
+  <text x="478" y="192" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#1971c2">推导步骤</text>
+  <text x="478" y="216" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#343a40">① 高度：z = r·cosθ</text>
+  <text x="478" y="238" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#343a40">② 水平距离：OP′ = r·sinθ</text>
+  <text x="478" y="260" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#343a40">③ x = OP′·cosφ，y = OP′·sinφ</text>
+  <text x="478" y="282" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#343a40">④ 把 ② 代入 ③ 得两条公式</text>
+  <text x="478" y="306" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="11" fill="#868e96">本质：先降到赤道面，再用平面极坐标</text>
+
+  <!-- 底部说明 -->
+  <text x="24" y="348" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">θ：OP 与 +z 轴的夹角（极角，0°~180°）；φ：OP′ 与 +x 轴的夹角（方位角，xy 平面内逆时针）。</text>
+  <text x="24" y="368" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">⚠️ θ、φ 的命名各资料不统一（有的对调），用前先确认约定；本页采用「θ 从 +z 起、φ 在 xy 面内」。</text>
+</svg>

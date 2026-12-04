@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440">
+  <defs>
+    <!-- 宣纸纹理 -->
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="3" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.06"/>
+      </feComponentTransfer>
+    </filter>
+    <!-- 淡墨晕染 -->
+    <filter id="ink-wash" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="5" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="7"/>
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+  </defs>
+
+  <!-- 宣纸底 -->
+  <rect width="720" height="440" fill="#f7f2e4"/>
+  <rect width="720" height="440" filter="url(#paper)"/>
+
+  <!-- 背景淡墨扫痕 -->
+  <g filter="url(#ink-wash)">
+    <path d="M 50 110 Q 160 76 250 100 Q 160 114 56 142 Z" fill="#141414" opacity="0.10"/>
+    <path d="M 400 368 Q 520 334 650 358 Q 530 370 410 396 Z" fill="#141414" opacity="0.10"/>
+  </g>
+
+  <!-- 泰卦：上坤（三阴）下乾（三阳），自下而上 -->
+  <g fill="#141414" opacity="0.92">
+    <!-- 上爻 · 阴 -->
+    <rect x="180" y="100" width="112" height="18" rx="9"/>
+    <rect x="308" y="100" width="112" height="18" rx="9"/>
+    <!-- 五爻 · 阴 -->
+    <rect x="180" y="142" width="112" height="18" rx="9"/>
+    <rect x="308" y="142" width="112" height="18" rx="9"/>
+    <!-- 四爻 · 阴 -->
+    <rect x="180" y="184" width="112" height="18" rx="9"/>
+    <rect x="308" y="184" width="112" height="18" rx="9"/>
+    <!-- 三爻 · 阳 -->
+    <rect x="180" y="226" width="240" height="18" rx="9"/>
+    <!-- 二爻 · 阳 -->
+    <rect x="180" y="268" width="240" height="18" rx="9"/>
+    <!-- 初爻 · 阳 -->
+    <rect x="180" y="310" width="240" height="18" rx="9"/>
+  </g>
+
+  <!-- 墨点飞溅 -->
+  <g fill="#141414">
+    <circle cx="452" cy="300" r="3.8" opacity="0.6"/>
+    <circle cx="468" cy="318" r="2" opacity="0.4"/>
+    <circle cx="146" cy="140" r="2.8" opacity="0.5"/>
+    <circle cx="132" cy="124" r="1.6" opacity="0.35"/>
+  </g>
+
+  <!-- 书法标题（竖排） -->
+  <text x="636" y="168" font-family="KaiTi, STKaiti, SimSun, serif" font-size="76" font-weight="700" fill="#141414">六</text>
+  <text x="636" y="258" font-family="KaiTi, STKaiti, SimSun, serif" font-size="76" font-weight="700" fill="#141414">爻</text>
+
+</svg>

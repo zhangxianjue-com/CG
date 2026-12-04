@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arr-o" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#e8590c"/></marker>
+    <marker id="arr-b" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#1971c2"/></marker>
+    <marker id="arr-g" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#2f9e44"/></marker>
+  </defs>
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">向量加法：首尾相接，起点指向终点</text>
+
+  <rect x="20" y="56" width="420" height="264" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+  <line x1="60" y1="300" x2="420" y2="300" stroke="#adb5bd" stroke-width="1.5"/>
+  <line x1="90" y1="80" x2="90" y2="320" stroke="#adb5bd" stroke-width="1.5"/>
+
+  <line x1="90" y1="270" x2="244" y2="222" stroke="#e8590c" stroke-width="3" marker-end="url(#arr-o)"/>
+  <text x="150" y="232" font-family="Consolas, monospace" font-size="15" font-weight="600" fill="#e8590c">a</text>
+
+  <line x1="250" y1="220" x2="314" y2="80" stroke="#1971c2" stroke-width="3" marker-end="url(#arr-b)"/>
+  <text x="292" y="140" font-family="Consolas, monospace" font-size="15" font-weight="600" fill="#1971c2">b</text>
+
+  <line x1="90" y1="270" x2="314" y2="76" stroke="#2f9e44" stroke-width="3.5" marker-end="url(#arr-g)"/>
+  <text x="196" y="160" font-family="Consolas, monospace" font-size="15" font-weight="600" fill="#2f9e44">a + b</text>
+
+  <circle cx="90" cy="270" r="4" fill="#495057"/>
+  <text x="72" y="288" font-family="Consolas, monospace" font-size="13" fill="#868e96">O</text>
+
+  <rect x="460" y="56" width="240" height="264" rx="8" fill="#e7f5ff" stroke="#1971c2"/>
+  <text x="478" y="86" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#1971c2">加法规则</text>
+  <text x="478" y="114" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">分量分别相加：</text>
+  <text x="478" y="138" font-family="Consolas, monospace" font-size="13" fill="#343a40">a+b = (x₁+x₂, y₁+y₂)</text>
+  <text x="478" y="176" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">几何：三角形法则——</text>
+  <text x="478" y="198" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">b 的起点接到 a 的终点，</text>
+  <text x="478" y="220" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">结果从 O 指向终点。</text>
+  <text x="478" y="252" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">等价：平行四边形法则</text>
+  <text x="478" y="274" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">（对角线即 a+b）</text>
+
+  <text x="24" y="348" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">交换律 a+b = b+a；与数乘一起构成向量的线性运算。</text>
+  <text x="24" y="368" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">图形学用途：位移叠加（先走 a 再走 b = 一次走 a+b）、速度合成。</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440">
+  <defs>
+    <!-- 宣纸纹理 -->
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="3" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.06"/>
+      </feComponentTransfer>
+    </filter>
+    <!-- 淡墨晕染 -->
+    <filter id="ink-wash" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="5" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="7"/>
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+  </defs>
+
+  <!-- 宣纸底 -->
+  <rect width="720" height="440" fill="#f7f2e4"/>
+  <rect width="720" height="440" filter="url(#paper)"/>
+
+  <!-- 背景淡墨扫痕 -->
+  <g filter="url(#ink-wash)">
+    <path d="M 40 350 Q 150 315 250 340 Q 150 354 46 382 Z" fill="#141414" opacity="0.10"/>
+    <path d="M 480 60 Q 590 30 690 52 Q 600 62 492 90 Z" fill="#141414" opacity="0.10"/>
+  </g>
+
+  <!-- 双环：外十二地支，内十天干 -->
+  <g>
+    <circle cx="300" cy="220" r="158" fill="none" stroke="#141414" stroke-width="4" opacity="0.70"/>
+    <circle cx="300" cy="220" r="104" fill="none" stroke="#141414" stroke-width="3" opacity="0.40"/>
+    <circle cx="300" cy="220" r="4" fill="#141414" opacity="0.55"/>
+  </g>
+
+  <!-- 十二地支（外环内侧，子居下，顺时针） -->
+  <g font-family="KaiTi, STKaiti, SimSun, serif" font-size="22" fill="#141414" text-anchor="middle" dominant-baseline="central">
+    <text x="300" y="350">子</text>
+    <text x="235" y="333">丑</text>
+    <text x="187" y="285">寅</text>
+    <text x="170" y="220">卯</text>
+    <text x="187" y="155">辰</text>
+    <text x="235" y="107">巳</text>
+    <text x="300" y="90">午</text>
+    <text x="365" y="107">未</text>
+    <text x="413" y="155">申</text>
+    <text x="430" y="220">酉</text>
+    <text x="413" y="285">戌</text>
+    <text x="365" y="333">亥</text>
+  </g>
+
+  <!-- 十天干（内环内侧，甲居上，顺时针） -->
+  <g font-family="KaiTi, STKaiti, SimSun, serif" font-size="19" fill="#141414" text-anchor="middle" dominant-baseline="central">
+    <text x="300" y="136">甲</text>
+    <text x="349" y="152">乙</text>
+    <text x="380" y="194">丙</text>
+    <text x="380" y="246">丁</text>
+    <text x="349" y="288">戊</text>
+    <text x="300" y="304">己</text>
+    <text x="251" y="288">庚</text>
+    <text x="220" y="246">辛</text>
+    <text x="220" y="194">壬</text>
+    <text x="251" y="152">癸</text>
+  </g>
+
+  <!-- 墨点飞溅 -->
+  <g fill="#141414">
+    <circle cx="492" cy="342" r="3.5" opacity="0.55"/>
+    <circle cx="508" cy="360" r="2" opacity="0.4"/>
+    <circle cx="120" cy="330" r="2.8" opacity="0.45"/>
+  </g>
+
+  <!-- 书法标题（竖排） -->
+  <text x="628" y="104" font-family="KaiTi, STKaiti, SimSun, serif" font-size="56" font-weight="700" fill="#141414">天</text>
+  <text x="628" y="168" font-family="KaiTi, STKaiti, SimSun, serif" font-size="56" font-weight="700" fill="#141414">干</text>
+  <text x="628" y="232" font-family="KaiTi, STKaiti, SimSun, serif" font-size="56" font-weight="700" fill="#141414">地</text>
+  <text x="628" y="296" font-family="KaiTi, STKaiti, SimSun, serif" font-size="56" font-weight="700" fill="#141414">支</text>
+
+</svg>

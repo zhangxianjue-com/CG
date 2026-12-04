@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540">
+  <defs>
+    <marker id="arr-b" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#1971c2"/></marker>
+    <marker id="arr-o" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#e8590c"/></marker>
+  </defs>
+  <rect width="720" height="540" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">点乘的三种图形学用法：都是「夹角 / 投影」在打分</text>
+
+  <!-- ① Lambert 光照 -->
+  <rect x="20" y="56" width="680" height="140" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+  <line x1="60" y1="170" x2="330" y2="170" stroke="#495057" stroke-width="4" stroke-linecap="round"/>
+  <line x1="180" y1="170" x2="180" y2="102" stroke="#1971c2" stroke-width="2.5" marker-end="url(#arr-b)"/>
+  <line x1="180" y1="170" x2="222" y2="118" stroke="#e8590c" stroke-width="2.5" marker-end="url(#arr-o)"/>
+  <path d="M 180 132 A 38 38 0 0 1 204 141" fill="none" stroke="#868e96" stroke-width="1.5"/>
+  <text x="192" y="134" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#495057">θ</text>
+  <text x="184" y="96" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#1971c2">N</text>
+  <text x="226" y="114" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#e8590c">L</text>
+  <text x="164" y="188" font-family="Consolas, monospace" font-size="12" fill="#868e96">P</text>
+  <text x="390" y="92" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#343a40">① Lambert 光照：亮度 ∝ N·L</text>
+  <text x="390" y="120" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#495057">N：表面法线；L：指向光源的单位向量</text>
+  <text x="390" y="146" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#495057">正对光源 θ→0° 最亮；N·L ≤ 0 无光照</text>
+  <text x="390" y="172" font-family="Consolas, monospace" font-size="12" fill="#868e96">intensity = max(dot(N, L), 0)</text>
+
+  <!-- ② 朝向判断 -->
+  <rect x="20" y="208" width="680" height="140" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+  <circle cx="70" cy="290" r="14" fill="#ffffff" stroke="#495057" stroke-width="2"/>
+  <circle cx="70" cy="290" r="5" fill="#495057"/>
+  <text x="44" y="322" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#868e96">眼睛</text>
+
+  <line x1="200" y1="250" x2="200" y2="330" stroke="#495057" stroke-width="4" stroke-linecap="round"/>
+  <line x1="200" y1="290" x2="162" y2="290" stroke="#1971c2" stroke-width="2.5" marker-end="url(#arr-b)"/>
+  <line x1="86" y1="290" x2="196" y2="290" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="170" y="280" font-family="Consolas, monospace" font-size="12" font-weight="600" fill="#1971c2">N</text>
+  <text x="118" y="342" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#2f9e44">正面 ✓ N·V &gt; 0</text>
+
+  <line x1="315" y1="250" x2="315" y2="330" stroke="#495057" stroke-width="4" stroke-linecap="round"/>
+  <line x1="315" y1="290" x2="353" y2="290" stroke="#1971c2" stroke-width="2.5" marker-end="url(#arr-b)"/>
+  <line x1="86" y1="294" x2="311" y2="294" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="322" y="280" font-family="Consolas, monospace" font-size="12" font-weight="600" fill="#1971c2">N</text>
+  <text x="270" y="342" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#e8590c">背面 ✗ N·V &lt; 0</text>
+
+  <text x="390" y="248" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#343a40">② 朝向判断：这面朝相机吗？</text>
+  <text x="390" y="276" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#495057">N：面法线；V：从表面指向眼睛</text>
+  <text x="390" y="302" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#2f9e44">N·V &gt; 0：正面（可见）</text>
+  <text x="390" y="328" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#e8590c">N·V &lt; 0：背面（可剔除，省性能）</text>
+
+  <!-- ③ 判在一侧 -->
+  <rect x="20" y="360" width="680" height="140" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+  <line x1="70" y1="450" x2="330" y2="450" stroke="#495057" stroke-width="4" stroke-linecap="round"/>
+  <line x1="200" y1="450" x2="200" y2="404" stroke="#1971c2" stroke-width="2.5" marker-end="url(#arr-b)"/>
+  <text x="206" y="414" font-family="Consolas, monospace" font-size="12" font-weight="600" fill="#1971c2">n</text>
+  <circle cx="150" cy="420" r="5" fill="#2f9e44"/>
+  <text x="126" y="410" font-family="Consolas, monospace" font-size="12" fill="#2f9e44">P₁</text>
+  <circle cx="258" cy="480" r="5" fill="#e8590c"/>
+  <text x="266" y="486" font-family="Consolas, monospace" font-size="12" fill="#e8590c">P₂</text>
+  <text x="76" y="470" font-family="Consolas, monospace" font-size="12" fill="#868e96">A</text>
+  <text x="322" y="470" font-family="Consolas, monospace" font-size="12" fill="#868e96">B</text>
+
+  <text x="390" y="400" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#343a40">③ 判在一侧：点在平面哪边？</text>
+  <text x="390" y="428" font-family="Consolas, monospace" font-size="13" fill="#343a40">d = (P − A) · n</text>
+  <text x="390" y="454" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#2f9e44">d &gt; 0：法线 n 所指的一侧（P₁）</text>
+  <text x="390" y="480" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#e8590c">d &lt; 0：另一侧（P₂）</text>
+
+  <!-- 底部总结 -->
+  <text x="24" y="524" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">同一把尺子三种用法：点乘始终在回答「方向有多一致」——正负号本身就是结论。</text>
+</svg>

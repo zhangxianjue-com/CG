@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arr-b" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#1971c2"/></marker>
+    <marker id="arr-o" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#e8590c"/></marker>
+  </defs>
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">旋转变换：长度不变，方向转过 θ</text>
+
+  <rect x="20" y="56" width="420" height="264" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+  <line x1="60" y1="260" x2="420" y2="260" stroke="#adb5bd" stroke-width="1.5"/>
+  <line x1="120" y1="80" x2="120" y2="320" stroke="#adb5bd" stroke-width="1.5"/>
+
+  <line x1="120" y1="260" x2="314" y2="260" stroke="#1971c2" stroke-width="3" marker-end="url(#arr-b)"/>
+  <text x="300" y="282" font-family="Consolas, monospace" font-size="14" font-weight="600" fill="#1971c2">v</text>
+
+  <line x1="120" y1="260" x2="268" y2="134" stroke="#e8590c" stroke-width="3" marker-end="url(#arr-o)"/>
+  <text x="276" y="128" font-family="Consolas, monospace" font-size="14" font-weight="600" fill="#e8590c">v′（旋转后）</text>
+
+  <path d="M 175 260 A 55 55 0 0 0 162 225" fill="none" stroke="#2f9e44" stroke-width="2"/>
+  <text x="180" y="240" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-style="italic" fill="#2f9e44">θ</text>
+
+  <path d="M 120 260 A 190 190 0 0 0 120 100" fill="none" stroke="#dee2e6" stroke-width="1" stroke-dasharray="4 5"/>
+
+  <circle cx="120" cy="260" r="4" fill="#495057"/>
+  <text x="102" y="278" font-family="Consolas, monospace" font-size="13" fill="#868e96">O</text>
+
+  <text x="60" y="316" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#868e96">逆时针为正方向；v 与 v′ 长度相同</text>
+
+  <rect x="460" y="56" width="240" height="264" rx="8" fill="#e7f5ff" stroke="#1971c2"/>
+  <text x="478" y="86" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#1971c2">旋转矩阵（2D）</text>
+  <text x="478" y="114" font-family="Consolas, monospace" font-size="12.5" fill="#343a40">[ cosθ  −sinθ ]</text>
+  <text x="478" y="136" font-family="Consolas, monospace" font-size="12.5" fill="#343a40">[ sinθ   cosθ ]</text>
+  <text x="478" y="168" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">角度用弧度：</text>
+  <text x="478" y="188" font-family="Consolas, monospace" font-size="12" fill="#343a40">glm::radians(45.0f)</text>
+  <text x="478" y="216" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">正交矩阵：A⁻¹ = Aᵀ</text>
+  <text x="478" y="238" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">det = 1（面积不变）</text>
+  <text x="478" y="268" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">3D：绕轴旋转</text>
+  <text x="478" y="290" font-family="Consolas, monospace" font-size="11.5" fill="#343a40">glm::rotate(m, 角度, 轴)</text>
+
+  <text x="24" y="348" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">旋转矩阵的列 = 基向量旋转后的坐标：第一列是 x 轴转 θ 后指向，第二列是 y 轴转 θ 后指向。</text>
+  <text x="24" y="368" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">3D 旋转分绕 x / y / z 轴与任意轴；组合顺序不同结果不同（欧拉角顺序问题）。</text>
+</svg>

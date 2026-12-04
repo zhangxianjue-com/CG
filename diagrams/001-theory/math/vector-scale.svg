@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arr-o" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#e8590c"/></marker>
+    <marker id="arr-g" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#2f9e44"/></marker>
+    <marker id="arr-b" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#1971c2"/></marker>
+  </defs>
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">向量数乘：长度伸缩，方向由 k 的正负决定</text>
+
+  <rect x="20" y="56" width="420" height="264" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+  <line x1="60" y1="290" x2="420" y2="290" stroke="#adb5bd" stroke-width="1.5"/>
+  <line x1="190" y1="80" x2="190" y2="316" stroke="#adb5bd" stroke-width="1.5"/>
+
+  <line x1="190" y1="250" x2="266" y2="218" stroke="#e8590c" stroke-width="3" marker-end="url(#arr-o)"/>
+  <text x="222" y="252" font-family="Consolas, monospace" font-size="15" font-weight="600" fill="#e8590c">v</text>
+
+  <line x1="190" y1="250" x2="342" y2="186" stroke="#2f9e44" stroke-width="3.5" marker-end="url(#arr-g)"/>
+  <text x="286" y="200" font-family="Consolas, monospace" font-size="15" font-weight="600" fill="#2f9e44">2v</text>
+
+  <line x1="190" y1="250" x2="114" y2="282" stroke="#1971c2" stroke-width="3" marker-end="url(#arr-b)"/>
+  <text x="128" y="272" font-family="Consolas, monospace" font-size="15" font-weight="600" fill="#1971c2">−v</text>
+
+  <circle cx="190" cy="250" r="4" fill="#495057"/>
+  <text x="172" y="268" font-family="Consolas, monospace" font-size="13" fill="#868e96">O</text>
+
+  <rect x="460" y="56" width="240" height="264" rx="8" fill="#e7f5ff" stroke="#1971c2"/>
+  <text x="478" y="86" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#1971c2">数乘规则</text>
+  <text x="478" y="114" font-family="Consolas, monospace" font-size="13" fill="#343a40">k·v = (k·x, k·y)</text>
+  <text x="478" y="152" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">k &gt; 0：同向，长度 × k</text>
+  <text x="478" y="176" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">k &lt; 0：反向，长度 × |k|</text>
+  <text x="478" y="200" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">k = 0：零向量</text>
+  <text x="478" y="238" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">分配律：</text>
+  <text x="478" y="260" font-family="Consolas, monospace" font-size="12.5" fill="#343a40">k(a+b) = ka + kb</text>
+
+  <text x="24" y="348" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">数乘只改长度、不改方向（k 为负时反向）——向量「平行」的定义就靠它。</text>
+  <text x="24" y="368" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">图形学用途：速度缩放、颜色亮度调节、沿方向前进 t 倍距离（P = P₀ + t·dir）。</text>
+</svg>

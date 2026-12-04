@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440">
+  <defs>
+    <!-- 手绘抖动滤镜：让直线微微歪扭，像手绘 -->
+    <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <!-- 漫画网点（半调） -->
+    <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.4" fill="#ffa94d"/>
+    </pattern>
+    <!-- 漫画风粗箭头 -->
+    <marker id="comic-arrow" markerUnits="userSpaceOnUse" markerWidth="26" markerHeight="26" refX="20" refY="13" orient="auto">
+      <path d="M 0 0 L 26 13 L 0 26 L 6 13 Z" fill="#e03131" stroke="#1a1a1a" stroke-width="2"/>
+    </marker>
+  </defs>
+
+  <!-- 白底（暖白） -->
+  <rect width="720" height="440" fill="#fffdf7"/>
+
+  <g filter="url(#rough)">
+    <!-- 漫画分镜框 -->
+    <rect x="12" y="12" width="696" height="416" fill="none" stroke="#1a1a1a" stroke-width="5"/>
+
+    <!-- 右上角网点装饰 -->
+    <rect x="596" y="16" width="104" height="54" fill="url(#dots)"/>
+
+    <!-- 标题黄色记号笔底 -->
+    <rect x="28" y="30" width="330" height="44" fill="#ffe066" transform="rotate(-1.2 193 52)"/>
+    <text x="44" y="64" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="28" font-weight="900" fill="#1a1a1a">向量 OA 是个啥？</text>
+
+    <!-- 坐标轴 -->
+    <line x1="80" y1="340" x2="575" y2="340" stroke="#1a1a1a" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 588 340 l -16 -8 l 0 16 z" fill="#1a1a1a"/>
+    <line x1="170" y1="340" x2="170" y2="155" stroke="#1a1a1a" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 170 142 l -8 16 l 16 0 z" fill="#1a1a1a"/>
+    <text x="592" y="332" font-family="Consolas, monospace" font-size="22" font-weight="700" fill="#1a1a1a">x</text>
+    <text x="180" y="152" font-family="Consolas, monospace" font-size="22" font-weight="700" fill="#1a1a1a">y</text>
+    <text x="146" y="366" font-family="Consolas, monospace" font-size="20" font-weight="700" fill="#1a1a1a">O</text>
+
+    <!-- 投影虚线 -->
+    <line x1="404" y1="140" x2="404" y2="340" stroke="#868e96" stroke-width="2.5" stroke-dasharray="8 7" stroke-linecap="round"/>
+    <line x1="404" y1="140" x2="170" y2="140" stroke="#868e96" stroke-width="2.5" stroke-dasharray="8 7" stroke-linecap="round"/>
+
+    <!-- 向量 OA（粗描边 + 漫画箭头） -->
+    <line x1="170" y1="340" x2="400" y2="143" stroke="#e03131" stroke-width="7" stroke-linecap="round" marker-end="url(#comic-arrow)"/>
+
+    <!-- A 点名牌 -->
+    <rect x="420" y="108" width="112" height="40" rx="9" fill="#ffffff" stroke="#1a1a1a" stroke-width="3.5"/>
+    <text x="436" y="136" font-family="Consolas, monospace" font-size="19" font-weight="700" fill="#1a1a1a">A(3, 4)</text>
+
+    <!-- 分量刻度 -->
+    <text x="394" y="370" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#e03131">3</text>
+    <text x="138" y="148" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#e03131">4</text>
+
+    <!-- 强调符号 -->
+    <text x="300" y="214" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="30" font-weight="900" fill="#e03131" transform="rotate(-10 310 210)">!!</text>
+    <text x="446" y="196" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="26" fill="#ffd43b" stroke="#1a1a1a" stroke-width="1">✦</text>
+
+    <!-- 对话气泡 -->
+    <path d="M 545 156 L 575 196 L 600 156 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="3.5" stroke-linejoin="round"/>
+    <rect x="430" y="58" width="252" height="98" rx="22" fill="#ffffff" stroke="#1a1a1a" stroke-width="3.5"/>
+    <text x="556" y="96" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1a1a1a" text-anchor="middle">坐标 = 沿 x 走 3</text>
+    <text x="556" y="126" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1a1a1a" text-anchor="middle">沿 y 走 4！</text>
+
+    <!-- 小人脸 -->
+    <circle cx="600" cy="302" r="42" fill="#ffe8cc" stroke="#1a1a1a" stroke-width="3.5"/>
+    <circle cx="585" cy="290" r="5" fill="#1a1a1a"/>
+    <circle cx="615" cy="290" r="5" fill="#1a1a1a"/>
+    <path d="M 582 314 Q 600 332 618 314" fill="none" stroke="#1a1a1a" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="573" cy="308" r="6" fill="#ffa8a8" opacity="0.85"/>
+    <circle cx="627" cy="308" r="6" fill="#ffa8a8" opacity="0.85"/>
+  </g>
+
+  <!-- 底部注记 -->
+  <text x="30" y="416" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">漫画风格样品 · 同一知识点对比技术风：/diagrams/001-theory/math/vector-cartesian.svg</text>
+</svg>

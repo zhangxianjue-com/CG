@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">单位矩阵 I：乘以任何矩阵都不改变它</text>
+
+  <rect x="20" y="56" width="420" height="264" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+
+  <g stroke="#adb5bd">
+    <rect x="90" y="110" width="52" height="52" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+    <rect x="142" y="110" width="52" height="52" fill="#ffffff"/>
+    <rect x="194" y="110" width="52" height="52" fill="#ffffff"/>
+    <rect x="90" y="162" width="52" height="52" fill="#ffffff"/>
+    <rect x="142" y="162" width="52" height="52" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+    <rect x="194" y="162" width="52" height="52" fill="#ffffff"/>
+    <rect x="90" y="214" width="52" height="52" fill="#ffffff"/>
+    <rect x="142" y="214" width="52" height="52" fill="#ffffff"/>
+    <rect x="194" y="214" width="52" height="52" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="18" fill="#343a40" text-anchor="middle">
+    <text x="116" y="142">1</text><text x="168" y="142">0</text><text x="220" y="142">0</text>
+    <text x="116" y="194">0</text><text x="168" y="194">1</text><text x="220" y="194">0</text>
+    <text x="116" y="246">0</text><text x="168" y="246">0</text><text x="220" y="246">1</text>
+  </g>
+  <text x="90" y="100" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#1971c2">主对角线 = 1，其余 = 0</text>
+
+  <text x="270" y="176" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" fill="#495057">M · I = I · M = M</text>
+  <text x="90" y="292" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">乘 I 等于什么都没做——变换的「起点」</text>
+
+  <rect x="460" y="56" width="240" height="264" rx="8" fill="#e7f5ff" stroke="#1971c2"/>
+  <text x="478" y="86" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#1971c2">要点</text>
+  <text x="478" y="116" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">定义：方阵，主对角线为 1、</text>
+  <text x="478" y="136" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">其余为 0（4×4 也一样）</text>
+  <text x="478" y="168" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">性质：M·I = I·M = M</text>
+  <text x="478" y="198" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">GLM 写法：</text>
+  <text x="478" y="220" font-family="Consolas, monospace" font-size="12" fill="#343a40">glm::mat4 m(1.0f);</text>
+  <text x="478" y="252" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">变换都从 I 开始叠加：</text>
+  <text x="478" y="274" font-family="Consolas, monospace" font-size="12" fill="#343a40">T · R · S · I</text>
+
+  <text x="24" y="348" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">类比：数字里的 1——乘它不改变任何数；单位矩阵就是矩阵里的「1」。</text>
+  <text x="24" y="368" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">常见错误：写 glm::mat4 m; 是全零矩阵（顶点会被清零），必须 glm::mat4 m(1.0f);。</text>
+</svg>

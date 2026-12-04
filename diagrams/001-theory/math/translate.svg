@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380">
+  <defs>
+    <marker id="arr-o" markerWidth="11" markerHeight="11" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#e8590c"/></marker>
+  </defs>
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text x="24" y="36" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#343a40">平移变换：点整体移动，形状不变</text>
+
+  <rect x="20" y="56" width="420" height="264" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+  <line x1="60" y1="300" x2="420" y2="300" stroke="#adb5bd" stroke-width="1.5"/>
+  <line x1="100" y1="80" x2="100" y2="320" stroke="#adb5bd" stroke-width="1.5"/>
+
+  <circle cx="170" cy="250" r="6" fill="#1971c2"/>
+  <text x="146" y="276" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#1971c2">P(x, y)</text>
+
+  <line x1="170" y1="250" x2="316" y2="166" stroke="#e8590c" stroke-width="3" marker-end="url(#arr-o)"/>
+  <text x="240" y="196" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#e8590c">t = (tₓ, t_y)</text>
+
+  <circle cx="320" cy="164" r="6" fill="#2f9e44"/>
+  <text x="330" y="158" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#2f9e44">P′(x+tₓ, y+t_y)</text>
+
+  <path d="M 320 250 L 320 172" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <path d="M 170 164 L 312 164" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+  <text x="60" y="236" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="12" fill="#868e96">平移向量只改变位置</text>
+
+  <rect x="460" y="56" width="240" height="264" rx="8" fill="#e7f5ff" stroke="#1971c2"/>
+  <text x="478" y="86" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#1971c2">平移矩阵</text>
+  <text x="478" y="114" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">3×3（2D 齐次）：</text>
+  <text x="478" y="138" font-family="Consolas, monospace" font-size="12" fill="#343a40">[1 0 tₓ]</text>
+  <text x="478" y="156" font-family="Consolas, monospace" font-size="12" fill="#343a40">[0 1 t_y]</text>
+  <text x="478" y="174" font-family="Consolas, monospace" font-size="12" fill="#343a40">[0 0 1]</text>
+  <text x="478" y="204" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">4×4（3D）：tₓ t_y t_z 放</text>
+  <text x="478" y="224" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">最后一列</text>
+  <text x="478" y="254" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">点（w=1）随平移走，</text>
+  <text x="478" y="274" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#343a40">方向（w=0）不动</text>
+  <text x="478" y="302" font-family="Consolas, monospace" font-size="12" fill="#868e96">glm::translate(m, t)</text>
+
+  <text x="24" y="348" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">平移 = 给每个点加上同一个偏移向量：P′ = P + t，写进齐次矩阵就是最后一列。</text>
+  <text x="24" y="368" font-family="Segoe UI, Microsoft YaHei, Helvetica, sans-serif" font-size="13" fill="#868e96">变换顺序有影响：先转后移 ≠ 先移后转（矩阵乘法不交换）。</text>
+</svg>
